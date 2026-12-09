@@ -117,7 +117,7 @@ Explicit Littlewood bounds for real Dirichlet L-functions, proved unconditionall
 </tr>
 </table>
 
-<div align="center"><b><a href="RESEARCH_RECORD.md">All 39 results, with how each is verified and its stated scope →</a></b></div>
+<div align="center"><b><a href="RESEARCH_RECORD.md">All 39 results, with how each is verified and its stated scope →</a></b><br/><a href="https://github.com/christopher-sl-labs/research#how-these-papers-differ-from-a-typical-lean-paper">How these papers differ from a typical Lean paper →</a></div>
 
 ## How he earns trust
 

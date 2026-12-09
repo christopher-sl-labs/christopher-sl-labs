@@ -21,6 +21,19 @@
 
 Every entry below states its result exactly as strongly as the paper does, together with the scope the paper itself declares.
 
+### How these papers differ from a typical Lean paper
+
+Many formal-methods papers machine-check a theorem that is already known. A few of these do that too, and say so. Most do something different:
+
+- **Mostly new results:** new codes with a complete classification, exact AES minima, a closed optimality gap, sharper explicit constants, and a certified value that excludes a published figure.
+- **Lean is one of five kinds of certificate**, alongside DRAT/LRAT refutations, exact rational witnesses, interval enclosures and SDP duals, each with its own independent checker.
+- **Large computations are carried into the kernel,** such as a 57,445-module certificate closure and a 3,416-segment sieve certificate.
+- **One script regenerates every number in each paper,** tampered inputs must be rejected, and every headline theorem's axioms are compared exactly to an allowlist.
+- **Independent weekly replay** runs on clean public servers.
+- **Applied domains are included:** power grids, cryptanalysis, quantum error correction and lattice physics.
+
+These are preprints and have not yet been peer reviewed. The full comparison is in the [research repository](https://github.com/christopher-sl-labs/research#how-these-papers-differ-from-a-typical-lean-paper).
+
 ---
 
 ## Milestones
