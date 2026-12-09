@@ -14,7 +14,7 @@
 
 | | |
 |---|---|
-| Preprints, September–December 2026 | **39**, all on Zenodo with DOIs |
+| Preprints, September–December 2026 | **39**, all on Zenodo with DOIs, and mirrored with one-command verification in [christopher-sl-labs/research](https://github.com/christopher-sl-labs/research) |
 | Preprints with Lean 4 kernel-checked components | **27** |
 | Preprints shipping a replay or verification bundle | **37** |
 | Areas | number theory · combinatorics · complexity · quantum codes and information · mathematical physics · certified optimisation · cryptography · numerical computing |
@@ -154,7 +154,7 @@ flowchart TB
     end
     G --> B[Replay bundle<br/>pinned toolchain, SHA-256 manifest,<br/>one script ending REPLAY OK]
     B --> P[(Hash-chained<br/>provenance ledger)]
-    B --> Z[Zenodo DOI<br/>CC BY-NC 4.0]
+    B --> Z[Zenodo DOI]
     B --> X[External kernel judges<br/>prove2.me · autoprize]
 ```
 
@@ -195,8 +195,8 @@ flowchart TB
 
 ### Check a result yourself
 
-1. Open any record above and download its bundle.
-2. Run `./replay.sh`, or follow `REPLAY.md`.
+1. Clone [christopher-sl-labs/research](https://github.com/christopher-sl-labs/research) and run `tools/verify.sh papers/<folder> --replay`, or open any record above and download its bundle.
+2. The replay rebuilds the checkers and re-verifies every certificate.
 3. Expect `REPLAY OK`. The script exits non-zero on any failure, and the paper's numbers are regenerated from the certificates, not copied.
 
 ---
