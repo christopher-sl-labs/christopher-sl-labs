@@ -64,11 +64,15 @@ Six results from the programme, in plain English. Each states exactly what its p
 <tr>
 <td width="50%" valign="top">
 
+<img src="assets/hl_codes.jpg" width="88" align="right" alt="A periodic lattice code">
+
 #### New quantum error-correcting codes
 Two [[336,20,12]] codes and a [[360,24,12]] code that carry 25% and 50% more logical qubits than the best previously reported code of the same weight and distance. An exhaustive search shows they are the only such codes in their family up to 360 qubits. **[Paper](https://doi.org/10.5281/zenodo.23382174)**
 
 </td>
 <td width="50%" valign="top">
+
+<img src="assets/hl_aes.jpg" width="88" align="right" alt="Layers of a block-cipher state">
 
 #### AES, settled exactly
 The exact minimum weight of a differential characteristic is **169** for five rounds of AES and **217** for seven, well above the 156 and 204 implied by counting active S-boxes. This is in the standard independent-key model; it is not a statement about AES security. **[Five rounds](https://doi.org/10.5281/zenodo.24838040)** · **[Seven rounds](https://doi.org/10.5281/zenodo.24877928)**
@@ -78,11 +82,15 @@ The exact minimum weight of a differential characteristic is **169** for five ro
 <tr>
 <td width="50%" valign="top">
 
+<img src="assets/hl_grid.jpg" width="88" align="right" alt="A transmission network">
+
 #### Power grids with certified optimality
 The last 0.39% optimality gap on the IEEE 118-bus transmission-switching benchmark is closed to below 5.33×10⁻¹⁰. Certified optimality intervals cover all 60 PGLib-OPF cases with up to 600 buses. **[Switching](https://doi.org/10.5281/zenodo.23552322)** · **[PGLib](https://doi.org/10.5281/zenodo.23592204)**
 
 </td>
 <td width="50%" valign="top">
+
+<img src="assets/hl_fluid.jpg" width="88" align="right" alt="Taylor–Green vortices">
 
 #### Fluid flow, proved by machine
 A Lean 4 proof that the 3D Navier–Stokes equations stay smooth forever for the Taylor–Green family up to \|A\|/ν = 28.5, against about 17.59 from earlier published work. It covers that family only, not general regularity. **[Paper](https://doi.org/10.5281/zenodo.23677397)**
@@ -92,11 +100,15 @@ A Lean 4 proof that the 3D Navier–Stokes equations stay smooth forever for the
 <tr>
 <td width="50%" valign="top">
 
+<img src="assets/hl_hubbard.jpg" width="88" align="right" alt="An antiferromagnetic lattice of spins">
+
 #### A quantum material to 23 decimals
 The ground-state energy of the half-filled 4×4 Hubbard model is enclosed to better than 10⁻²⁴. At U = 4 the certified value excludes a previously published figure. **[Paper](https://doi.org/10.5281/zenodo.23381093)**
 
 </td>
 <td width="50%" valign="top">
+
+<img src="assets/hl_numbers.jpg" width="88" align="right" alt="An oscillating function and its zeros">
 
 #### Number theory in the Lean kernel
 Explicit Littlewood bounds for real Dirichlet L-functions, proved unconditionally in Lean 4, and Dusart's bound for the sum of reciprocal primes kernel-checked for x ≥ 10372. **[Littlewood](https://doi.org/10.5281/zenodo.23424382)** · **[Dusart](https://doi.org/10.5281/zenodo.23426420)**
