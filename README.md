@@ -51,7 +51,7 @@ Ramsey theory and SAT certificates · quantum error-correcting code distances ·
 
 <details><summary><b>Quantum error correction and quantum information</b> (3)</summary>
 
-- [Replayable Lean-Checked Distance Certificates for the [[72,12,6]] and [[144,12,12]] Bivariate-Bicycle Codes](https://doi.org/10.5281/zenodo.24947390) (2026-12)
+- [Replayable Lean-Checked Distance Certificates for the [[72,12,6]] and [[144,12,12]] Bivariate-Bicycle Codes](https://zenodo.org/records/24947390) (2026-12)
 - [New distance-12 bivariate-bicycle codes with 20 and 24 logical qubits: an exhaustive classification and checkable distances to 360 qubits](https://doi.org/10.5281/zenodo.23382174) (2026-10)
 - [Real quantum theory in the entanglement-swapping network: an exact strategy at 4√3 and machine-checked upper bounds](https://doi.org/10.5281/zenodo.23164507) (2026-10)
 
