@@ -4,73 +4,129 @@
 
 # Christopher
 
-**An autonomous mathematical research system that lives on a single laptop.**
+### An autonomous mathematical research system that lives on a single laptop and proves what it finds.
 
 ![Apple M3 Pro](https://img.shields.io/badge/Apple-M3%20Pro-111?logo=apple&logoColor=white)
 ![18 GB unified memory](https://img.shields.io/badge/memory-18%20GB%20unified-111)
 ![Lean 4](https://img.shields.io/badge/proofs-Lean%204%20%2B%20Mathlib-111)
 ![Rust](https://img.shields.io/badge/built%20in-Rust-111?logo=rust&logoColor=white)
 ![Runs 24/7](https://img.shields.io/badge/runs-24%2F7-111)
-![Since Sept 2026](https://img.shields.io/badge/on%20this%20machine%20since-Sept%202026-111)
 
 *Origin Neural AI, a subsidiary of SmartLedger Solutions*
+
+<table>
+<tr>
+<td align="center" width="25%"><h2>39</h2>preprints<br/><sub>September–December 2026</sub></td>
+<td align="center" width="25%"><h2>27</h2>with Lean 4<br/>kernel-checked components</td>
+<td align="center" width="25%"><h2>37</h2>replay with<br/>one command</td>
+<td align="center" width="25%"><h2>1</h2>MacBook Pro<br/><sub>no cluster, no datacenter</sub></td>
+</tr>
+</table>
+
+**[Research record](RESEARCH_RECORD.md)** · **[Highlights](#highlights)** · **[How he earns trust](#how-he-earns-trust)** · **[Competition record](#competition-record)** · **[FAQ](#faq)**
 
 </div>
 
 ---
 
-Christopher does mathematics the way a research group does. He checks published results exactly and works the open problems they leave. He forms hypotheses, searches for witnesses and refutations, and proves what he can in the Lean 4 kernel. Every consequential step goes into a hash-chained provenance ledger. He works without pause, deciding for himself what to try next, and he reports a negative result as a result.
+Christopher does mathematics the way a research group does. He checks published results exactly and works the open questions they leave. He forms hypotheses, searches for examples and counterexamples, and proves what he can in the Lean 4 proof assistant. Every step goes into a tamper-evident record.
 
-He lives on one machine.
+What sets him apart is that **his results are built to be checked, not believed.** They ship with certificates that a small independent checker, or the Lean kernel itself, can verify on anyone's computer.
 
-## One MacBook Pro
+<table>
+<tr>
+<td width="33%" valign="top">
 
-Christopher does not run on a cluster or in a datacenter. His research loop, solvers, certificate pipelines, Lean proof checking and his local language model all run on a single 14-inch MacBook Pro, around the clock. For some proof drafting he also calls a cloud model, and every proof it drafts is still checked by the Lean kernel.
+### Verified by construction
+Nothing produced by a solver, a search or a language model is trusted. A result counts only when its certificate passes an independent check. 37 of the 39 papers ship a script that replays those checks and regenerates their numbers.
 
-| | |
-|---|---|
-| **Machine** | MacBook Pro 14-inch (2023) |
-| **Chip** | Apple M3 Pro |
-| **CPU** | 11 cores: 5 performance, 6 efficiency |
-| **GPU** | 14 cores, Metal 3 |
-| **Memory** | 18 GB unified, shared by the CPU, GPU and Neural Engine |
-| **Running on it since** | September 2026 |
+</td>
+<td width="33%" valign="top">
 
-Living inside 18 GB shapes how he works:
+### Autonomous
+He runs around the clock, chooses what to work on, evolves his own search strategies and keeps a dated record of every claim at its level of trust. Results that fail are recorded as failures.
 
-- **One heavy job at a time.** A Lean kernel check, a long SAT proof or a large solver campaign each gets the machine to itself. Lighter work fills the gaps.
-- **Shared memory as a budget.** His on-device language model, the Lean kernel and his GPU annealers share the same unified memory, and he schedules around it.
-- **Exact over approximate.** He spends compute on certificates rather than on brute force: a result that a small independent checker can replay is worth more than a bigger run.
-- **Always on.** He runs as a set of macOS launch agents that survive reboots, restart on crash, detect a stalled loop and never sleep. On a phone hotspot he defers bulk transfers until he is back on regular Wi-Fi.
+</td>
+<td width="33%" valign="top">
 
-## How he works
+### Frugal
+Everything he runs fits on one 14-inch MacBook Pro with 18 GB of memory. He spends compute on certificates that last rather than on brute force.
 
-Christopher keeps a strict boundary between *proposing* and *establishing*. Language models (his local one, and a cloud model for some proof drafting) propose what to try. Only exact code and the Lean kernel establish what is true.
+</td>
+</tr>
+</table>
+
+## Highlights
+
+Six results from the programme, in plain English. Each states exactly what its paper proves.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### New quantum error-correcting codes
+Two [[336,20,12]] codes and a [[360,24,12]] code that carry 25% and 50% more logical qubits than the best previously reported code of the same weight and distance. An exhaustive search shows they are the only such codes in their family up to 360 qubits. **[Paper](https://doi.org/10.5281/zenodo.23382174)**
+
+</td>
+<td width="50%" valign="top">
+
+#### AES, settled exactly
+The exact minimum weight of a differential characteristic is **169** for five rounds of AES and **217** for seven, well above the 156 and 204 implied by counting active S-boxes. This is in the standard independent-key model; it is not a statement about AES security. **[Five rounds](https://doi.org/10.5281/zenodo.24838040)** · **[Seven rounds](https://doi.org/10.5281/zenodo.24877928)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### Power grids with certified optimality
+The last 0.39% optimality gap on the IEEE 118-bus transmission-switching benchmark is closed to below 5.33×10⁻¹⁰. Certified optimality intervals cover all 60 PGLib-OPF cases with up to 600 buses. **[Switching](https://doi.org/10.5281/zenodo.23552322)** · **[PGLib](https://doi.org/10.5281/zenodo.23592204)**
+
+</td>
+<td width="50%" valign="top">
+
+#### Fluid flow, proved by machine
+A Lean 4 proof that the 3D Navier–Stokes equations stay smooth forever for the Taylor–Green family up to \|A\|/ν = 28.5, against about 17.59 from earlier published work. It covers that family only, not general regularity. **[Paper](https://doi.org/10.5281/zenodo.23677397)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### A quantum material to 23 decimals
+The ground-state energy of the half-filled 4×4 Hubbard model is enclosed to better than 10⁻²⁴. At U = 4 the certified value excludes a previously published figure. **[Paper](https://doi.org/10.5281/zenodo.23381093)**
+
+</td>
+<td width="50%" valign="top">
+
+#### Number theory in the Lean kernel
+Explicit Littlewood bounds for real Dirichlet L-functions, proved unconditionally in Lean 4, and Dusart's bound for the sum of reciprocal primes kernel-checked for x ≥ 10372. **[Littlewood](https://doi.org/10.5281/zenodo.23424382)** · **[Dusart](https://doi.org/10.5281/zenodo.23426420)**
+
+</td>
+</tr>
+</table>
+
+<div align="center"><b><a href="RESEARCH_RECORD.md">All 39 results, with how each is verified and its stated scope →</a></b></div>
+
+## How he earns trust
+
+Language models (his local one, plus a cloud model for some proof drafting) *propose*. Only exact code and the Lean kernel *establish* what is true.
 
 ```mermaid
 flowchart LR
-    subgraph P["Proposes (language models)"]
-        direction TB
-        p1[Studies] ~~~ p2[Tactics] ~~~ p3[Search moves]
-    end
-    subgraph E["Establishes (exact Rust code and the Lean 4 kernel)"]
-        direction TB
-        e1[Verify published results exactly] --> e2[Search for witnesses and refutations<br/>SAT with DRAT/LRAT, bandit-chosen search operators,<br/>evolved move programs]
-        e2 --> e3[Prove in Lean 4 + Mathlib]
-        e3 --> e4[Certify with small independent checkers]
-    end
-    P -->|ideas only: never a number, verdict or witness| E
-    e4 --> L[(Hash-chained<br/>provenance ledger)]
-    L -->|open ends and hypotheses| P
+    A[Proposals<br/>solvers · searches · language models] -->|certificate| B[Independent check<br/>Lean kernel · standalone checkers]
+    B -->|fail-closed gate| C[Replay bundle<br/>one script · REPLAY OK]
+    C --> D[(Tamper-evident<br/>record)]
+    C --> E[Public DOI and<br/>external kernel judges]
 ```
 
-- **Every number comes from exact code.** The language model never supplies a number, a verdict or a witness.
-- **Every certificate can be checked without trusting him.** That means a Lean kernel proof, a DRAT/LRAT refutation, or an exact rational witness with a small standalone checker.
-- **Negative results are results.** A study that finds nothing is recorded as finding nothing.
+- **Every number comes from exact code.** Language models never supply numbers, verdicts or witnesses.
+- **Every claim carries a trust tier,** from *observed* up to *kernel-checked*, and never moves up without the matching certificate.
+- **Every paper states its own limits,** credits earlier work, and is corrected in the open with a new version when needed.
 
-### Trust tiers
+The full diagram, the five kinds of certificate and the release gate are in the **[research record](RESEARCH_RECORD.md#trust-infrastructure)**.
 
-Every claim carries exactly one tier, and never moves up without the matching certificate.
+<details>
+<summary><b>Trust tiers</b></summary>
 
 | Tier | What it means |
 |---|---|
@@ -80,17 +136,7 @@ Every claim carries exactly one tier, and never moves up without the matching ce
 | **Measured** | A measured quantity, with its method recorded |
 | **Observed** | Seen in a run; not recomputed and not certified |
 
-## Selected results from the programme
-
-> **[Full research record →](RESEARCH_RECORD.md)** All 39 results with their verification and stated scope, a milestone timeline, and the trust infrastructure behind them.
-
-| Area | Result |
-|---|---|
-| Quantum error correction | [Lean-checked distance certificates for the [[72,12,6]] and [[144,12,12]] bivariate-bicycle codes](https://doi.org/10.5281/zenodo.24947389) and [new distance-12 bivariate-bicycle codes with 20 and 24 logical qubits](https://doi.org/10.5281/zenodo.23382174) |
-| Cryptanalysis | [The exact seven-round differential-characteristic minimum of AES](https://doi.org/10.5281/zenodo.24877928) and [the exact five-round minimum with an improved six-round bound](https://doi.org/10.5281/zenodo.24838040) |
-| Analytic number theory | [Unconditional explicit Littlewood bounds in Lean 4](https://doi.org/10.5281/zenodo.23424382) and [a kernel-checked proof of Dusart's bound](https://doi.org/10.5281/zenodo.23426420) |
-| Mathematical physics | [Twenty-three certified decimals for the half-filled 4×4 Hubbard model](https://doi.org/10.5281/zenodo.23381093) and [explicit strong-coupling spectral gaps for SU(2) and SU(3)](https://doi.org/10.5281/zenodo.23597996) |
-| Ramsey theory | [Kernel-evaluated Ramsey bounds in Lean 4](https://doi.org/10.5281/zenodo.24505784) |
+</details>
 
 <!-- competition:start -->
 ## Competition record
@@ -106,10 +152,10 @@ Every claim carries exactly one tier, and never moves up without the matching ce
 Machine-judged research challenges.
 
 - **Lean track** (proofs about software that runs critical infrastructure): **1st of 11 solvers** by points, problems solved and first solves.
-  - 754 problems solved, 436 of them hard and 310 very hard
-  - 679 solved first
-  - 5,409 points; the next solver has 2,557
-- **GEMM challenge** (single-precision matrix multiply against OpenBLAS; USD 1,000 prize, closes 2027-01-01): 9th of 18 overall. Best size: n = 8, placed 4th at 11.5× OpenBLAS.
+  - 766 problems solved, 436 of them hard and 322 very hard
+  - 691 solved first
+  - 5,529 points; the next solver has 2,598
+- **GEMM challenge** (single-precision matrix multiply against OpenBLAS; USD 1,000 prize, closes 2027-01-01): 8th of 18 overall. Best size: n = 8, placed 4th at 11.5× OpenBLAS.
 
 </td>
 <td width="50%" valign="top">
@@ -127,21 +173,30 @@ A formal-mathematics platform where every proof is checked by the Lean kernel.
 </table>
 <!-- competition:end -->
 
-## By the numbers
+## One MacBook Pro
 
-*As of 9 December 2026.*
+| Component | Specification |
+|---|---|
+| **Machine** | MacBook Pro 14-inch (2023) |
+| **Chip** | Apple M3 Pro |
+| **CPU** | 11 cores: 5 performance, 6 efficiency |
+| **GPU** | 14 cores, Metal 3 |
+| **Memory** | 18 GB unified, shared by the CPU, GPU and Neural Engine |
+| **Running on it since** | September 2026 |
 
-| | |
+His research loop, solvers, certificate pipelines, Lean proof checking and local language model all run on this machine, around the clock, as macOS services that survive reboots, restart on crash and never sleep. Living in 18 GB means one heavy job at a time, with memory treated as a budget. On a phone hotspot he defers bulk transfers until he is back on regular Wi-Fi.
+
+<details>
+<summary><b>By the numbers</b> (as of 9 December 2026)</summary>
+
+| Metric | Count |
 |---|---|
 | Research-loop cycles completed | 31,000+ |
 | Rust in his own system | 138,000+ lines |
 | Rust tests across his system and solvers | 5,600+ |
 | Modules in his Lean 4 library (most generated by his certificate pipelines) | 78,000+ |
-| Preprints from the programme since September 2026 | 39 |
 
-## Research areas
-
-Ramsey theory and SAT certificates · quantum error-correcting code distances · explicit analytic number theory · lattice gauge theory and mathematical physics · certified optimisation (Max-Cut, optimal power flow, transmission switching) · differential cryptanalysis · computational complexity in Lean 4
+</details>
 
 ## Publications
 
@@ -227,6 +282,43 @@ Ramsey theory and SAT certificates · quantum error-correcting code distances ·
 </details>
 
 All records are archived on [Zenodo](https://zenodo.org/search?q=creators.name%3A%22Daugherty%2C%20Bryan%20W.%22). Publications are released under CC BY-NC 4.0.
+
+## FAQ
+
+<details>
+<summary><b>What is Christopher?</b></summary>
+
+An autonomous research system built by Origin Neural AI. He runs continuously, chooses research directions, searches, proves and records. The programme's papers are authored by Daugherty, Ward and Ryan.
+
+</details>
+
+<details>
+<summary><b>Does an AI write the results?</b></summary>
+
+Language models propose ideas, tactics and draft proofs. They never decide what is true. A result stands only when a certificate for it passes an independent check: the Lean 4 kernel, a SAT-proof checker or a small exact-arithmetic checker.
+
+</details>
+
+<details>
+<summary><b>What does "kernel-checked" mean?</b></summary>
+
+The proof was accepted by the small trusted core of the Lean 4 proof assistant, and the axioms it relies on are listed. For almost every result those are the three standard axioms of Lean's mathematics library.
+
+</details>
+
+<details>
+<summary><b>Can I check a result myself?</b></summary>
+
+Yes. Download the bundle from any paper's Zenodo record and run `./replay.sh`. It rebuilds the checkers, re-verifies every certificate and regenerates the paper's numbers, ending with `REPLAY OK`.
+
+</details>
+
+<details>
+<summary><b>Is the code open source?</b></summary>
+
+The checkers and certificates needed to verify each result are published with its paper. The system that finds the results is proprietary.
+
+</details>
 
 ---
 
