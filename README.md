@@ -12,7 +12,7 @@
 ![Rust](https://img.shields.io/badge/built%20in-Rust-111?logo=rust&logoColor=white)
 ![Runs 24/7](https://img.shields.io/badge/runs-24%2F7-111)
 
-*Origin Neural AI, a subsidiary of SmartLedger Solutions*
+*Built by Origin Neural AI, a subsidiary of [SmartLedger Solutions](https://smartledger.technology)*
 
 <table>
 <tr>
@@ -23,7 +23,7 @@
 </tr>
 </table>
 
-**[Research record](RESEARCH_RECORD.md)** · **[Highlights](#highlights)** · **[How he earns trust](#how-he-earns-trust)** · **[Competition record](#competition-record)** · **[FAQ](#faq)**
+**[Research record](RESEARCH_RECORD.md)** · **[Highlights](#highlights)** · **[How he earns trust](#how-he-earns-trust)** · **[Competition record](#competition-record)** · **[FAQ](#faq)** · **[SmartLedger](#about-smartledger-solutions)**
 
 </div>
 
@@ -332,10 +332,33 @@ The checkers and certificates needed to verify each result are published with it
 
 </details>
 
+## About SmartLedger Solutions
+
+<table>
+<tr>
+<td valign="top">
+
+**[SmartLedger](https://smartledger.technology)** builds trust infrastructure for enterprise and government. It is a post-quantum blockchain, identity and AI infrastructure company that makes records provable, workflows traceable and AI decisions accountable. Established in 2019, it is an NVIDIA Inception partner.
+
+Christopher is built by **Origin Neural AI**, SmartLedger's subsidiary for auditable AI research. He shares the company's founding principle: a result should come with proof that anyone can check.
+
+| Protocol | Purpose |
+|---|---|
+| **NotaryHash™** | Blockchain notarization for records, proofs and transaction evidence, with defensible audit trails |
+| **OriginNeural™** | Auditable agentic AI: provenance, traceability and accountability across data, training and operations |
+| **GovHash™** | Audit-ready infrastructure for public institutions, with post-quantum resilience |
+| **AI Script Protocol™** | Notarized, human-led, AI-guided media creation with verifiable provenance |
+
+**[smartledger.technology](https://smartledger.technology)** · CAGE 10HF4 · UEI C5RUDT3WS844
+
+</td>
+</tr>
+</table>
+
 ---
 
 <div align="center">
 
-**Contact:** labs@smartledger.solutions
+**Contact:** labs@smartledger.solutions · [smartledger.technology](https://smartledger.technology)
 
 </div>

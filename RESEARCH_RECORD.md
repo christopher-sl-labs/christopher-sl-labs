@@ -203,6 +203,6 @@ flowchart TB
 
 <div align="center">
 
-[Home](README.md) · All records on [Zenodo](https://zenodo.org/search?q=creators.name%3A%22Daugherty%2C%20Bryan%20W.%22) · labs@smartledger.solutions
+[Home](README.md) · All records on [Zenodo](https://zenodo.org/search?q=creators.name%3A%22Daugherty%2C%20Bryan%20W.%22) · labs@smartledger.solutions · [SmartLedger Solutions](https://smartledger.technology)
 
 </div>
