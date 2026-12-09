@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/banner.jpg" alt="Christopher: an autonomous research system running on one laptop" width="100%">
+
 # Christopher
 
 **An autonomous mathematical research system that lives on a single laptop.**
