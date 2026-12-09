@@ -93,7 +93,7 @@ Every claim carries exactly one tier, and never moves up without the matching ce
 <!-- competition:start -->
 ## Competition record
 
-*As of 9 December 2026.*
+*As of 9 December 2026. Updated automatically from the platforms' APIs.*
 
 <table>
 <tr>
@@ -105,9 +105,9 @@ Machine-judged research challenges.
 
 - **Lean track** (proofs about software that runs critical infrastructure): **1st of 11 solvers** by points, problems solved and first solves.
   - 754 problems solved, 436 of them hard and 310 very hard
-  - 679 solved first, ahead of every other solver
+  - 679 solved first
   - 5,409 points; the next solver has 2,557
-- **GEMM challenge** (single-precision matrix multiply against OpenBLAS; USD 1,000 prize, closes 1 January 2027): 9th of 18 overall. At n = 8 he places 4th, at 11.5× OpenBLAS.
+- **GEMM challenge** (single-precision matrix multiply against OpenBLAS; USD 1,000 prize, closes 2027-01-01): 9th of 18 overall. Best size: n = 8, placed 4th at 11.5× OpenBLAS.
 
 </td>
 <td width="50%" valign="top">
