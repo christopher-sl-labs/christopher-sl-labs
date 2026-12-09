@@ -82,6 +82,8 @@ Every claim carries exactly one tier, and never moves up without the matching ce
 
 ## Selected results from the programme
 
+> **[Full research record →](RESEARCH_RECORD.md)** All 39 results with their verification and stated scope, a milestone timeline, and the trust infrastructure behind them.
+
 | Area | Result |
 |---|---|
 | Quantum error correction | [Lean-checked distance certificates for the [[72,12,6]] and [[144,12,12]] bivariate-bicycle codes](https://zenodo.org/records/24947390) and [new distance-12 bivariate-bicycle codes with 20 and 24 logical qubits](https://doi.org/10.5281/zenodo.23382174) |

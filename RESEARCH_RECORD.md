@@ -1,0 +1,208 @@
+<div align="center">
+
+# Research record
+
+**What the programme has established since September 2026, and how anyone can check it.**
+
+*As of 9 December 2026 · 39 preprints · Daugherty, Ward, Ryan · Origin Neural AI*
+
+</div>
+
+---
+
+## At a glance
+
+| | |
+|---|---|
+| Preprints, September–December 2026 | **39**, all on Zenodo with DOIs |
+| Preprints with Lean 4 kernel-checked components | **27** |
+| Preprints shipping a replay or verification bundle | **37** |
+| Areas | number theory · combinatorics · complexity · quantum codes and information · mathematical physics · certified optimisation · cryptography · numerical computing |
+
+Every entry below states its result exactly as strongly as the paper does, together with the scope the paper itself declares.
+
+---
+
+## Milestones
+
+| Date | Milestone |
+|---|---|
+| 23 Sep 2026 | The programme's first replayable exact-rational certificates: DC optimal transmission switching, with a producer whose numbers are never trusted |
+| 24 Sep 2026 | A DRAT-certified SAT refutation shows that a hypothetical (3,10)-graph of order 40 has no vertex of degree 4 |
+| 5 Oct 2026 | Certified hard-square zero-free disk of radius 0.112591; what the paper calls the first rigorous complex zero (to its knowledge) of the Gross–Witten–Wadia partition function; real quantum theory's network value narrowed to [4√3, 7.65685] |
+| 11 Oct 2026 | Kernel-checked spectral gaps of the SU(2) Kogut–Susskind ladder for N = 3 to 8 |
+| 14 Oct 2026 | New [[336,20,12]] and [[360,24,12]] bivariate-bicycle codes, proved to be the only such classes, and the 4×4 Hubbard ground-state energy to 23 certified decimals, excluding a published value |
+| 15–18 Oct 2026 | Explicit Littlewood bounds, first certified and then kernel-checked unconditionally in Lean 4 |
+| 17 Oct 2026 | Dusart's bound for Σ 1/p kernel-checked, with its Chebyshev input reduced to one published table row |
+| 19 Oct 2026 | Independent rebuild, kernel replay and semantic audit of a public Lean release of the 7/8 zero-free half-plane |
+| 22 Oct 2026 | The IEEE 118-bus transmission-switching gap closed from 0.39% to below 5.33×10⁻¹⁰ |
+| 23 Oct 2026 | Certified optimality intervals for all 60 PGLib-OPF cases with up to 600 buses; explicit strong-coupling gaps for SU(2) and SU(3) |
+| 26 Oct 2026 | Lean proof of Navier–Stokes global regularity for the Taylor–Green family up to \|A\|/ν = 28.5 |
+| 24–27 Nov 2026 | Ramsey bounds, Khrapchenko's formula-size bound and exponential DNNF lower bounds for Hamiltonicity, all in Lean 4 |
+| 3–5 Dec 2026 | Exact AES differential-characteristic minima: 30, 54, 150, then **169** for five rounds and **217** for seven |
+| 6 Dec 2026 | Lean-checked distance certificates for the [[72,12,6]] and [[144,12,12]] bivariate-bicycle codes |
+
+---
+
+## Results by area
+
+### Quantum error correction and quantum information
+
+| Result | Verification | Scope as stated |
+|---|---|---|
+| [**New distance-12 bivariate-bicycle codes**](https://doi.org/10.5281/zenodo.23382174): two inequivalent [[336,20,12]] codes and a [[360,24,12]] code, with 25% and 50% more logical qubits than the best previously reported weight-6 code at distance 12. Exhaustive enumeration shows they are the only such classes for n ≤ 360, k ≥ 20. The release also certifies the distances of the IBM bivariate-bicycle ladder, including exactly 24 for [[360,12]]. | DRAT-certified SAT, replayable search trees with a Lean-proved pruning lemma; clean replay 44/44 | Weight-6, three-term family only |
+| [**Lean-checked distances of [[72,12,6]] and the gross code [[144,12,12]]**](https://zenodo.org/records/24947390), by a uniform certificate route | Lean 4 with a proved-sound SAT encoder, LRAT leaves and symmetry transport; axiom sets compared exactly | Not the first Lean proof of the gross-code distance (QECLean was earlier); leaves use native evaluation |
+| [**Real quantum theory in the entanglement-swapping network**](https://doi.org/10.5281/zenodo.23164507): an exact real strategy reaching 4√3, and an upper bound of 7.6568542496, improving the published 7.6605 | Exact integer SDP certificate accepted by a checker proved sound in Lean 4 | The optimum remains open inside the interval |
+
+### Cryptography
+
+| Result | Verification | Scope as stated |
+|---|---|---|
+| [**The exact seven-round differential-characteristic minimum of AES is 217**](https://doi.org/10.5281/zenodo.24877928), above the 204 implied by active S-boxes | Exhaustive structured enumeration; dependency-free Rust checker; replay ends `REPLAY OK` | Independent-round-key model; single characteristics, not differential probabilities or AES security |
+| [**The exact five-round minimum is 169**](https://doi.org/10.5281/zenodo.24838040), and six rounds are bounded below by 189 | As above, with an independent re-implementation cross-check | As above |
+| [**Certified minima for 2, 3 and 4 rounds: 30, 54, 150**](https://doi.org/10.5281/zenodo.24807546) | LRAT-certified UNSAT (two checkers) plus a Lean proof that the encoding is complete; the two-round chain is a closed kernel theorem | As above |
+| [**Higher-order spectral screening of cryptographic tables**](https://doi.org/10.5281/zenodo.24814117): a widely used bispectral statistic is shown not to respect affine equivalence (z from −6.11 to +6.21 across equivalent AES variants); a CCZ-invariant replacement is identified | Lean 4 proofs, rigorous enclosures, and a pre-registered frozen protocol with Holm correction | "Spectral atypicality is not evidence of weakness" |
+
+### Analytic number theory
+
+| Result | Verification | Scope as stated |
+|---|---|---|
+| [**Unconditional explicit Littlewood bounds**](https://doi.org/10.5281/zenodo.23424382): for primitive real χ mod q ≥ 10¹⁰⁰, L(1,χ) ≥ 0.0621 / log log q | Lean 4 kernel; axioms limited to the standard three; release gate with a fresh kernel replay | q ≥ 10¹⁰⁰; imports a third-party Lean proof of the 7/8 zero-free half-plane |
+| [**Certified harmonic-measure barriers**](https://doi.org/10.5281/zenodo.23400115): a key log-control threshold lowered from 10^1778.3 to 10^28.6 | Fail-closed box-certificate checkers; replay 11/11 | Littlewood bounds conditional on zero-freeness; optimum within the stated model |
+| [**Dusart's bound for Σ 1/p, kernel-checked**](https://doi.org/10.5281/zenodo.23426420), for x ≥ 10372, with both thresholds shown to be the least integers | Kernel-evaluated sieve certificates with a soundness-proved checker; replay 10/10 | Rests on one published refereed Chebyshev table row for t ≥ ⌊e²²⌋ |
+| [**A second route to Dusart's bound**](https://doi.org/10.5281/zenodo.23501708), via a Lean-formalised Chirre–Helfgott estimate and all 21,136,130 zeta zeros up to height 10⁷ + 2 | Lean kernel plus certified Arb zero computations | Conditional on externally computed zero hypotheses |
+| [**Explicit Chebyshev bounds in Lean**](https://doi.org/10.5281/zenodo.23475183): \|ψ(x) − x\| ≤ 700 x^(61/64) for x ≥ 2²⁵⁶ | Lean 4 kernel; replay 8/8 | Very large thresholds |
+| [**Hermite–Biehler theorems for shifted Riemann ξ**](https://doi.org/10.5281/zenodo.23443994): de Bruijn's disk localisation extended to Ξ with a sharp radius | Lean 4 (14 modules); replay 7/7 | Global results classical; local ones conditional on a verified height |
+| [**Certified optimality in the quasi-Riemann-hypothesis exponent system**](https://doi.org/10.5281/zenodo.23462319): the minimum is Liu's 0.874957019420099…, attained only at Liu's parameters | Exact Farkas-type certificates; core lemma kernel-checked; replay 18/18 | Optimal within the stated system, not among all methods |
+| [**Independent audit of a public 7/8 nonvanishing release**](https://doi.org/10.5281/zenodo.23461827): 2,926 modules rebuilt, eight final statements reproduced byte for byte, eight audit tickets closed | Fresh-environment kernel replays; replay 23/23 | Scoped verification of a third-party release |
+| [**Machine-checked statements at p = 23**](https://doi.org/10.5281/zenodo.24452086): 124.126423 < ln \|M\| < 124.126424 for the Monster order, the index of Γ₀(p), and others | Lean 4 (91 audited theorems) and Rust checkers | Selected finite statements; v1 defects corrected openly in v2 and v3 |
+| [**Kernel-checked point counts for explicit curves**](https://doi.org/10.5281/zenodo.24882787) realising known manypoints-table entries | Mathlib-free Lean checker | No new table record claimed |
+| [**Certified bounds on the logarithm of the Monster order**](https://doi.org/10.5281/zenodo.23217444): 124 < ln \|M\| < 125 | Exact integer arithmetic | Elementary |
+| [**Minimal vanishing sums of roots of unity**](https://doi.org/10.5281/zenodo.23483793): for N = 2pq, exactly the antipodal pairs and the signed bonds of K_{p,q}, with exact counts | Exact arithmetic and complete Hilbert bases | No machine-checked proof; novelty not fully established |
+
+### Combinatorics and Ramsey theory
+
+| Result | Verification | Scope as stated |
+|---|---|---|
+| [**No degree-4 vertex in a hypothetical (3,10)-graph of order 40**](https://doi.org/10.5281/zenodo.22945441), removing a diameter-2 hypothesis from earlier work | DRAT proof checked by drat-trim | One of six cases; "not progress toward a Ramsey value" |
+| [**Kernel-evaluated Ramsey bounds in Lean 4**](https://doi.org/10.5281/zenodo.24505784): twelve classical lower bounds with witnesses on up to 101 vertices, and R(3,3), R(3,4), R(3,5), R(4,4) exactly | Lean kernel evaluation with a verified bitmask clique checker; no native evaluation | No new bound claimed |
+| [**Eigenvalue coincidences on the triangular-lattice torus**](https://doi.org/10.5281/zenodo.23437270): exactly sixteen sporadic coincidence classes; multiplicity at most 48, with equality iff 420 \| M | Exact integer arithmetic; existence of each coincidence Lean-checked | Computer-assisted classification |
+
+### Computational complexity in Lean 4
+
+| Result | Verification | Scope as stated |
+|---|---|---|
+| [**Exponential DNNF lower bounds for Hamiltonicity**](https://doi.org/10.5281/zenodo.24590890), directed and undirected, with matching upper-bound circuits and 130 DRAT-certified small cases | Lean 4 (117 audited theorems), two independent circuit checkers | Restricted circuit classes only; no P vs NP claim |
+| [**Khrapchenko's formula-size bound**](https://doi.org/10.5281/zenodo.24543149) and its n² corollary for parity | Lean 4 kernel | Formulas, not circuits |
+| [**P ⊆ EXPTIME and two constant-language witnesses**](https://doi.org/10.5281/zenodo.24545081), for a public platform's complexity definitions | Lean 4 kernel | The platform's definitions only |
+
+### Mathematical physics and lattice models
+
+| Result | Verification | Scope as stated |
+|---|---|---|
+| [**Twenty-three certified decimals for the half-filled 4×4 Hubbard model**](https://doi.org/10.5281/zenodo.23381093): ground-state energy enclosures narrower than 10⁻²⁴; at U = 4 the value rounds to −13.62185 and excludes the published −13.62192 | Rigorous Temple enclosures, Lean proofs of key steps, independent Rust checker | Finite 4×4 periodic lattice |
+| [**Navier–Stokes global regularity for the Taylor–Green family**](https://doi.org/10.5281/zenodo.23677397) up to \|A\|/ν = 28.5, against about 17.59 converted from earlier published work | Lean 4 kernel, with a second independent kernel accepting the export | Taylor–Green family and neighbourhoods only; not general regularity |
+| [**Explicit strong-coupling spectral gaps for SU(2) and SU(3)**](https://doi.org/10.5281/zenodo.23597996), uniform in the volume, at couplings 3072/95 and 1296/35 times earlier constants | Exact rational arithmetic in two implementations plus an independent verifier | Lattice at strong coupling; not the continuum mass-gap problem |
+| [**SU(2) Kogut–Susskind ladder, spin ½**](https://doi.org/10.5281/zenodo.23306460): ground state simple and centre-trivial at every size and coupling; certified gaps for N = 3 to 8 | Lean 4 kernel-checked integer certificates | Truncated ladder; finite sizes |
+| [**SU(2) Kogut–Susskind ladder, spin 1**](https://doi.org/10.5281/zenodo.23306462): certified gaps at N = 3, 4 | Lean 4 certificates (57,445-module closure) | Draft; identification partly by paper proof |
+| [**Certified hard-square lattice gas**](https://doi.org/10.5281/zenodo.23163222): zero-free disk of radius 0.112591 (beating the generic 27/256) and a deterministic algorithm, up to 1258.7× faster than brute force at n = 25 | Interval arithmetic; Lean-checked Collatz–Wielandt certificate; external reproduction 38/38 | Partial path coverage at width 5 |
+| [**Certified finite-volume lattice gauge theory and random matrices**](https://doi.org/10.5281/zenodo.23163224): exact 3D Z₂ partition functions, an exact identification with Stephanov's ensemble, and a rigorous complex zero of the Gross–Witten–Wadia partition function | Interval arithmetic and exact rationals; external reproduction 38/38 | Finite volume; not continuum QCD |
+
+### Certified optimisation and power systems
+
+| Result | Verification | Scope as stated |
+|---|---|---|
+| [**Connected DC optimal transmission switching**](https://doi.org/10.5281/zenodo.23552322): the IEEE 118-bus gap closed from 0.39% to below 5.33×10⁻¹⁰; exact replay scales to 78,478 buses | Exact rational certificates, a Lean reflected checker for 11 artifacts, mutation testing | DC models; large cases replay-checked rather than kernel-checked |
+| [**Exact certificates for AC transmission switching**](https://doi.org/10.5281/zenodo.23590481): a unique globally optimal topology on PGLib case5 among all 64, and intervals up to 500 buses | Exact rationals, Krawczyk existence tests, Lean replay of 72 leaf certificates | Declared model |
+| [**Certified optimality intervals for PGLib-OPF**](https://doi.org/10.5281/zenodo.23592204): all 60 cases with up to 600 buses; on 8 cases a widely used solver's reported objective falls below the certified lower bound | Exactly verified SDP-relaxation certificates; feasibility proved by interval existence tests | Up to 600 buses; widths up to 11.63% |
+| [**Exactly verified intervals for the small PGLib cases**](https://doi.org/10.5281/zenodo.23617827), with relative widths down to 8.0×10⁻¹¹ | Solver-free checker replays 6,299 certificates in 53 s and rejects a 14-category tamper suite | Nine small cases |
+| [**Replayable rational certificates for DC transmission switching**](https://doi.org/10.5281/zenodo.22920204), the format and verifier the later work builds on | Standard-library verifier; all 23 mutations rejected | Declared instances |
+
+### Numerical computing
+
+| Result | Verification | Scope as stated |
+|---|---|---|
+| [**Opposite-side residuals in Newton–Schulz refinement**](https://doi.org/10.5281/zenodo.23197034): a pre-registered predictor matches held-out families within a factor of about 1.6 | Exact rational measurements; thresholds committed before the code | Empirical predictor, not a theorem |
+| [**A refuted golden-ratio floating-point conjecture**](https://doi.org/10.5281/zenodo.23197036), exactly reversible integer maps, and a fixed-width lifting wavelet | Exhaustive measurement; pre-registration | Expository, with a negative result |
+
+---
+
+## Trust infrastructure
+
+Nothing a solver, a search or a language model produces is trusted. A result counts only once a small, independent checker, or the Lean kernel itself, accepts a certificate for it, and every step leaves a record that anyone can replay.
+
+```mermaid
+flowchart TB
+    subgraph U["Untrusted: proposes"]
+        direction LR
+        u1[Solvers and searches] ~~~ u2[SAT solvers] ~~~ u3[Interval and SDP producers] ~~~ u4[Language models]
+    end
+    U -->|emit| C
+    subgraph C["Certificates: one of five kinds"]
+        direction LR
+        c1[Lean 4 proof<br/>axioms recorded] ~~~ c2[DRAT / LRAT<br/>refutation] ~~~ c3[Exact rational<br/>witness] ~~~ c4[Interval / ball<br/>enclosure] ~~~ c5[SDP dual<br/>certificate]
+    end
+    C --> K
+    subgraph K["Independent checking"]
+        direction LR
+        k1[Lean kernel<br/>per module] ~~~ k2[Second kernel<br/>on the export] ~~~ k3[Small standalone checkers<br/>sharing no producer code] ~~~ k4[Two SAT proof checkers]
+    end
+    K --> G
+    subgraph G["Release gate: fail closed"]
+        direction LR
+        g1[Axiom allowlist<br/>exact match] ~~~ g2[Static audit<br/>no sorry, no macros] ~~~ g3[Rejection suites<br/>tampered inputs must fail] ~~~ g4[Negative controls]
+    end
+    G --> B[Replay bundle<br/>pinned toolchain, SHA-256 manifest,<br/>one script ending REPLAY OK]
+    B --> P[(Hash-chained<br/>provenance ledger)]
+    B --> Z[Zenodo DOI<br/>CC BY-NC 4.0]
+    B --> X[External kernel judges<br/>prove2.me · autoprize]
+```
+
+### The layers
+
+1. **Untrusted producers.** Solvers, searches, SAT solvers, interval and SDP producers, and language models only *propose*. Producer code is never needed to check a result, and it is not shipped.
+2. **Certificates.** Every claimed result comes with one of five machine-checkable objects:
+   - a Lean 4 proof with its axioms recorded;
+   - a DRAT or LRAT refutation;
+   - an exact rational witness;
+   - an interval or ball enclosure;
+   - an SDP dual certificate in exact arithmetic.
+3. **Independent checking.**
+   - The Lean kernel checks every module, and where noted a second, independent kernel re-checks the exported proofs.
+   - Small standalone checkers, written separately from the producers, replay rational and interval certificates.
+   - SAT proofs are checked by two different proof checkers.
+4. **A fail-closed release gate.** A release fails unless every check passes:
+   - every theorem's axioms must exactly match an allowlist, normally the standard three (`propext`, `Classical.choice`, `Quot.sound`);
+   - the static audit must find no `sorry` and no custom syntax;
+   - every tampered input in a rejection suite must be rejected;
+   - negative-control projects must fail as expected.
+5. **Replay bundles.** Each release pins its toolchain, lists a SHA-256 for every file, and ships one script that rebuilds the checkers and regenerates every number in the paper, ending with `REPLAY OK`.
+6. **Provenance and tiers.**
+   - Every consequential step is appended to a hash-chained ledger.
+   - Every claim carries a trust tier: observed, measured, recomputed, independently verified or kernel-checked. A claim never moves up a tier without the matching certificate.
+7. **Outside acceptance.** Results also stand in places the programme does not control:
+   - a DOI on Zenodo;
+   - kernel acceptance on prove2.me, where every proof is re-checked by the platform's Lean kernel;
+   - the machine judge on autoprize.
+
+### Practices that keep the claims honest
+
+- **Scope is stated in the paper**, with lines such as "not the continuum mass-gap problem", "not differential probabilities or AES security" and "no P vs NP claim".
+- **Priority is claimed carefully.** Prior work is credited even when it came first; the gross-code distance paper names the earlier Lean proof, for example.
+- **Corrections are published as new versions** that say what changed, such as the p = 23 statements (v1 to v3) and the vanishing-sums paper (v1.0 to v1.5).
+- **Negative results are published**, such as the refuted golden-ratio conjecture and the bound that says it is "not progress toward a Ramsey value".
+- **Measured claims are pre-registered:** thresholds are frozen before the data, multiple tests are corrected, and failed predictions are reported.
+
+### Check a result yourself
+
+1. Open any record above and download its bundle.
+2. Run `./replay.sh`, or follow `REPLAY.md`.
+3. Expect `REPLAY OK`. The script exits non-zero on any failure, and the paper's numbers are regenerated from the certificates, not copied.
+
+---
+
+<div align="center">
+
+[Home](README.md) · All records on [Zenodo](https://zenodo.org/search?q=creators.name%3A%22Daugherty%2C%20Bryan%20W.%22) · labs@smartledger.solutions
+
+</div>
