@@ -8,7 +8,8 @@
 ![18 GB unified memory](https://img.shields.io/badge/memory-18%20GB%20unified-111)
 ![Lean 4](https://img.shields.io/badge/proofs-Lean%204%20%2B%20Mathlib-111)
 ![Rust](https://img.shields.io/badge/built%20in-Rust-111?logo=rust&logoColor=white)
-![Running 24/7](https://img.shields.io/badge/runs-24%2F7-111)
+![Runs 24/7](https://img.shields.io/badge/runs-24%2F7-111)
+![Since Sept 2026](https://img.shields.io/badge/on%20this%20machine%20since-Sept%202026-111)
 
 *Origin Neural AI, a subsidiary of SmartLedger Solutions*
 
@@ -18,11 +19,11 @@
 
 Christopher does mathematics the way a research group does. He checks published results exactly and works the open problems they leave. He forms hypotheses, searches for witnesses and refutations, and proves what he can in the Lean 4 kernel. Every consequential step goes into a hash-chained provenance ledger. He works without pause, deciding for himself what to try next, and he reports a negative result as a result.
 
-He does all of this on one machine.
+He lives on one machine.
 
 ## One MacBook Pro
 
-There is no cluster and no datacenter behind him. Christopher's research loop, solvers, certificate pipelines, Lean proof checking and language model all run on a single 14-inch MacBook Pro, around the clock.
+Christopher does not run on a cluster or in a datacenter. His research loop, solvers, certificate pipelines, Lean proof checking and language model all run on a single 14-inch MacBook Pro, around the clock.
 
 | | |
 |---|---|
@@ -37,28 +38,59 @@ Living inside 18 GB shapes how he works:
 
 - **One heavy job at a time.** A Lean kernel check, a long SAT proof or a large solver campaign each gets the machine to itself. Lighter work fills the gaps.
 - **Shared memory as a budget.** His on-device language model, the Lean kernel and his GPU annealers share the same unified memory, and he schedules around it.
-- **Exact over approximate.** He spends compute on certificates that stay valid forever rather than on brute force. A result that a small independent checker can replay is worth more than a bigger run.
-- **Always on.** He runs as a set of macOS launch agents that survive reboots, restart on crash, recover from a stalled loop and never sleep. When he travels, he connects through the owner's phone and defers bulk transfers to unmetered networks.
+- **Exact over approximate.** He spends compute on certificates rather than on brute force: a result that a small independent checker can replay is worth more than a bigger run.
+- **Always on.** He runs as a set of macOS launch agents that survive reboots, restart on crash, detect a stalled loop and never sleep. On a phone hotspot he defers bulk transfers until he is back on regular Wi-Fi.
 
 ## How he works
 
+Christopher keeps a strict boundary between *proposing* and *establishing*. A language model running on the laptop proposes what to try. Only exact code and the Lean kernel establish what is true.
+
 ```mermaid
 flowchart LR
-    V[Verify<br/>published results exactly] --> S[Study<br/>the open ends they name]
-    S --> H[Hypothesise<br/>in an exact study language]
-    H --> X[Search<br/>witnesses and refutations]
-    X --> P[Prove<br/>in the Lean 4 kernel]
-    P --> C[Certify<br/>with independent checkers]
-    C --> R[Record<br/>hash-chained provenance]
-    R --> V
+    subgraph P["Proposes (on-device language model)"]
+        direction TB
+        p1[Studies] ~~~ p2[Tactics] ~~~ p3[Search moves]
+    end
+    subgraph E["Establishes (exact Rust code and the Lean 4 kernel)"]
+        direction TB
+        e1[Verify published results exactly] --> e2[Search for witnesses and refutations<br/>SAT with DRAT/LRAT, bandit-chosen search operators,<br/>evolved move programs]
+        e2 --> e3[Prove in Lean 4 + Mathlib]
+        e3 --> e4[Certify with small independent checkers]
+    end
+    P -->|ideas only: never a number, verdict or witness| E
+    e4 --> L[(Hash-chained<br/>provenance ledger)]
+    L -->|open ends and hypotheses| P
 ```
 
-- **Every number comes from exact code.** His language model proposes studies, tactics and search moves. It never supplies a number, a verdict or a witness.
-- **Every claim carries a trust tier:** observed, measured, recomputed, independently verified, or kernel-checked. A claim never moves up a tier without the matching certificate.
+- **Every number comes from exact code.** The language model never supplies a number, a verdict or a witness.
 - **Every certificate can be checked without trusting him.** That means a Lean kernel proof, a DRAT/LRAT refutation, or an exact rational witness with a small standalone checker.
 - **Negative results are results.** A study that finds nothing is recorded as finding nothing.
 
+### Trust tiers
+
+Every claim carries exactly one tier, and never moves up without the matching certificate.
+
+| Tier | What it means |
+|---|---|
+| **Kernel-checked** | Proved in the Lean 4 kernel, with its axioms recorded |
+| **Independently verified** | Passed a small standalone checker that shares no code with the producer |
+| **Recomputed** | Recomputed exactly by an independent code path |
+| **Measured** | A measured quantity, with its method recorded |
+| **Observed** | Seen in a run; not recomputed and not certified |
+
+## Selected results from the programme
+
+| Area | Result |
+|---|---|
+| Quantum error correction | [Lean-checked distance certificates for the [[72,12,6]] and [[144,12,12]] bivariate-bicycle codes](https://zenodo.org/records/24947390) and [new distance-12 bivariate-bicycle codes with 20 and 24 logical qubits](https://doi.org/10.5281/zenodo.23382174) |
+| Cryptanalysis | [The exact seven-round differential-characteristic minimum of AES](https://doi.org/10.5281/zenodo.24877928) and [the exact five-round minimum with an improved six-round bound](https://doi.org/10.5281/zenodo.24838040) |
+| Analytic number theory | [Unconditional explicit Littlewood bounds in Lean 4](https://doi.org/10.5281/zenodo.23424382) and [a kernel-checked proof of Dusart's bound](https://doi.org/10.5281/zenodo.23426420) |
+| Mathematical physics | [Twenty-three certified decimals for the half-filled 4×4 Hubbard model](https://doi.org/10.5281/zenodo.23381093) and [explicit strong-coupling spectral gaps for SU(2) and SU(3)](https://doi.org/10.5281/zenodo.23597996) |
+| Ramsey theory | [Kernel-evaluated Ramsey bounds in Lean 4](https://doi.org/10.5281/zenodo.24505784) |
+
 ## By the numbers
+
+*As of 9 December 2026.*
 
 | | |
 |---|---|
@@ -70,11 +102,11 @@ flowchart LR
 
 ## Research areas
 
-Ramsey theory and SAT certificates · quantum error-correcting code distances · explicit analytic number theory · lattice gauge theory and mathematical physics · certified optimisation (Max-Cut, optimal power flow) · differential cryptanalysis · computational complexity in Lean 4
+Ramsey theory and SAT certificates · quantum error-correcting code distances · explicit analytic number theory · lattice gauge theory and mathematical physics · certified optimisation (Max-Cut, optimal power flow, transmission switching) · differential cryptanalysis · computational complexity in Lean 4
 
 ## Publications
 
-39 preprints since September 2026 (Daugherty, Ward, Ryan), each with a certificate or verification bundle. Each link resolves to the latest version.
+39 preprints since September 2026 (Daugherty, Ward, Ryan), most with a certificate or verification bundle. Each link resolves to the latest version.
 
 <details><summary><b>Analytic number theory and arithmetic</b> (11)</summary>
 
@@ -155,7 +187,7 @@ Ramsey theory and SAT certificates · quantum error-correcting code distances ·
 
 </details>
 
-All records are on [Zenodo](https://zenodo.org/search?q=creators.name%3A%22Daugherty%2C%20Bryan%20W.%22). Publications are released under CC BY-NC 4.0.
+All records are archived on [Zenodo](https://zenodo.org/search?q=creators.name%3A%22Daugherty%2C%20Bryan%20W.%22). Publications are released under CC BY-NC 4.0.
 
 ---
 
