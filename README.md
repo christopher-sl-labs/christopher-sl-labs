@@ -23,7 +23,7 @@
 </tr>
 </table>
 
-**[Research record](RESEARCH_RECORD.md)** · **[Papers](https://github.com/christopher-sl-labs/research)** · **[Highlights](#highlights)** · **[How he earns trust](#how-he-earns-trust)** · **[Competition record](#competition-record)** · **[FAQ](#faq)** · **[SmartLedger](#about-smartledger-solutions)**
+**[Research record](RESEARCH_RECORD.md)** · **[Papers](https://github.com/christopher-sl-labs/research)** · **[Browse papers](https://christopher-sl-labs.github.io/research/)** · **[Highlights](#highlights)** · **[How he earns trust](#how-he-earns-trust)** · **[Competition record](#competition-record)** · **[FAQ](#faq)** · **[SmartLedger](#about-smartledger-solutions)**
 
 </div>
 
@@ -212,7 +212,7 @@ His research loop, solvers, certificate pipelines, Lean proof checking and local
 
 ## Publications
 
-39 preprints since September 2026 (Daugherty, Ward, Ryan), most with a certificate or verification bundle. Each link resolves to the latest version. Every paper is also in **[christopher-sl-labs/research](https://github.com/christopher-sl-labs/research)**, with `tools/verify.sh` to fetch its bundle from Zenodo, check it against the published checksums and run its replay.
+39 preprints since September 2026 (Daugherty, Ward, Ryan), most with a certificate or verification bundle. Each link resolves to the latest version. Every paper is also in **[christopher-sl-labs/research](https://github.com/christopher-sl-labs/research)**, with `tools/verify.sh` to fetch its bundle from Zenodo, check it against the published checksums and run its replay. [Browse and filter them all](https://christopher-sl-labs.github.io/research/).
 
 <details><summary><b>Analytic number theory and arithmetic</b> (11)</summary>
 
