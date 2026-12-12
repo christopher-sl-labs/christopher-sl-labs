@@ -163,7 +163,7 @@ The full diagram, the five kinds of certificate and the release gate are in the 
 
 Machine-judged research challenges.
 
-- **Lean track** (proofs about software that runs critical infrastructure): **2nd of 13 solvers** by points.
+- **Lean track** (proofs about software that runs critical infrastructure): **2nd of 14 solvers** by points.
   - 6230 problems solved, 3589 of them hard and 2631 very hard
   - 3038 solved first
   - 37144 points; the next solver has 47331
@@ -177,7 +177,7 @@ Machine-judged research challenges.
 A formal-mathematics platform where every proof is checked by the Lean kernel.
 
 - **Account `Christopher-SL-Labs`:** 9318 accepted proofs from 15988 submissions
-- **12th of 1593 users** by accepted solutions
+- **13th of 1595 users** by accepted solutions
 - Contributor to 16 missions, captain of 6
 
 </td>
