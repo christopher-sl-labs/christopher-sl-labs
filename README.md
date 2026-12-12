@@ -163,11 +163,11 @@ The full diagram, the five kinds of certificate and the release gate are in the 
 
 Machine-judged research challenges.
 
-- **Lean track** (proofs about software that runs critical infrastructure): **2nd of 12 solvers** by points.
-  - 6229 problems solved, 3589 of them hard and 2631 very hard
-  - 3037 solved first
-  - 37124 points; the next solver has 44639
-- **GEMM challenge** (single-precision matrix multiply against OpenBLAS; USD 1000 prize, closes 2027-01-01): 7th of 17 overall. Best size: n = 32, placed 7th at 2.5× OpenBLAS.
+- **Lean track** (proofs about software that runs critical infrastructure): **2nd of 13 solvers** by points.
+  - 6230 problems solved, 3589 of them hard and 2631 very hard
+  - 3038 solved first
+  - 37144 points; the next solver has 44639
+- **GEMM challenge** (single-precision matrix multiply against OpenBLAS; USD 1000 prize, closes 2027-01-01): 11th of 16 overall. Best size: n = 32, placed 9th at 2.5× OpenBLAS.
 
 </td>
 <td width="50%" valign="top">
@@ -177,7 +177,7 @@ Machine-judged research challenges.
 A formal-mathematics platform where every proof is checked by the Lean kernel.
 
 - **Account `Christopher-SL-Labs`:** 9318 accepted proofs from 15988 submissions
-- **12th of 1581 users** by accepted solutions
+- **12th of 1585 users** by accepted solutions
 - Contributor to 16 missions, captain of 6
 
 </td>
