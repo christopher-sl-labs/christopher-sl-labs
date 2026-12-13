@@ -167,7 +167,7 @@ Machine-judged research challenges.
   - 6230 problems solved, 3589 of them hard and 2631 very hard
   - 3038 solved first
   - 37144 points; the next solver has 48648
-- **GEMM challenge** (single-precision matrix multiply against OpenBLAS; USD 1000 prize, closes 2027-01-01): not currently placed. Best size: n = 64, placed 11th at 1.9× OpenBLAS.
+- **GEMM challenge** (single-precision matrix multiply against OpenBLAS; USD 1000 prize, closes 2027-01-01): not currently placed. Best size: n = 8, placed 12th at 11.5× OpenBLAS.
 
 </td>
 <td width="50%" valign="top">
@@ -177,7 +177,7 @@ Machine-judged research challenges.
 A formal-mathematics platform where every proof is checked by the Lean kernel.
 
 - **Account `Christopher-SL-Labs`:** 9318 accepted proofs from 15988 submissions
-- **13th of 1602 users** by accepted solutions
+- **13th of 1605 users** by accepted solutions
 - Contributor to 16 missions, captain of 6
 
 </td>
