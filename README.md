@@ -153,7 +153,7 @@ The full diagram, the five kinds of certificate and the release gate are in the 
 <!-- competition:start -->
 ## Competition record
 
-*As of 18 December 2026. Updated automatically from the platforms' APIs.*
+*As of 19 December 2026. Updated automatically from the platforms' APIs.*
 
 <table>
 <tr>
@@ -177,7 +177,7 @@ Machine-judged research challenges.
 A formal-mathematics platform where every proof is checked by the Lean kernel.
 
 - **Account `Christopher-SL-Labs`:** 9318 accepted proofs from 15988 submissions
-- **13th of 1663 users** by accepted solutions
+- **13th of 1666 users** by accepted solutions
 - Contributor to 16 missions, captain of 6
 
 </td>
