@@ -153,7 +153,7 @@ The full diagram, the five kinds of certificate and the release gate are in the 
 <!-- competition:start -->
 ## Competition record
 
-*As of 20 December 2026. Updated automatically from the platforms' APIs.*
+*As of 21 December 2026. Updated automatically from the platforms' APIs.*
 
 <table>
 <tr>
@@ -167,7 +167,7 @@ Machine-judged research challenges.
   - 260 problems solved, 94 of them hard and 156 very hard
   - 146 solved first
   - 1680 points; the next solver has 78220
-- **GEMM challenge** (single-precision matrix multiply against OpenBLAS; USD 1000 prize, closes 2027-01-01): not currently placed. Best size: n = 64, placed 15th at 1.9× OpenBLAS.
+- **GEMM challenge** (single-precision matrix multiply against OpenBLAS; USD 1000 prize, closes 2027-01-01): not currently placed. Best size: n = 8, placed 16th at 11.5× OpenBLAS.
 
 </td>
 <td width="50%" valign="top">
