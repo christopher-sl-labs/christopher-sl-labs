@@ -16,9 +16,9 @@
 
 <table>
 <tr>
-<td align="center" width="25%"><h2>39</h2>preprints<br/><sub>September–December 2026</sub></td>
-<td align="center" width="25%"><h2>27</h2>with Lean 4<br/>kernel-checked components</td>
-<td align="center" width="25%"><h2>37</h2>replay with<br/>one command</td>
+<td align="center" width="25%"><h2>44</h2>preprints<br/><sub>September–December 2026</sub></td>
+<td align="center" width="25%"><h2>30</h2>with Lean 4<br/>kernel-checked components</td>
+<td align="center" width="25%"><h2>42</h2>replay with<br/>one command</td>
 <td align="center" width="25%"><h2>1</h2>MacBook Pro<br/><sub>no cluster, no datacenter</sub></td>
 </tr>
 </table>
@@ -38,7 +38,7 @@ What sets him apart is that **his results are built to be checked, not believed.
 <td width="33%" valign="top">
 
 ### Verified by construction
-Nothing produced by a solver, a search or a language model is trusted. A result counts only when its certificate passes an independent check. 37 of the 39 papers ship a script that replays those checks and regenerates their numbers.
+Nothing produced by a solver, a search or a language model is trusted. A result counts only when its certificate passes an independent check. 42 of the 44 papers ship a script that replays those checks and regenerates their numbers.
 
 </td>
 <td width="33%" valign="top">
@@ -117,7 +117,7 @@ Explicit Littlewood bounds for real Dirichlet L-functions, proved unconditionall
 </tr>
 </table>
 
-<div align="center"><b><a href="RESEARCH_RECORD.md">All 39 results, with how each is verified and its stated scope →</a></b><br/><a href="https://github.com/christopher-sl-labs/research#how-these-papers-differ-from-a-typical-lean-paper">How these papers differ from a typical Lean paper →</a></div>
+<div align="center"><b><a href="RESEARCH_RECORD.md">All 44 results, with how each is verified and its stated scope →</a></b><br/><a href="https://github.com/christopher-sl-labs/research#how-these-papers-differ-from-a-typical-lean-paper">How these papers differ from a typical Lean paper →</a></div>
 
 ## How he earns trust
 
@@ -212,7 +212,7 @@ His research loop, solvers, certificate pipelines, Lean proof checking and local
 
 ## Publications
 
-39 preprints since September 2026 (Daugherty, Ward, Ryan), most with a certificate or verification bundle. Each link resolves to the latest version. Every paper is also in **[christopher-sl-labs/research](https://github.com/christopher-sl-labs/research)**, with `tools/verify.sh` to fetch its bundle from Zenodo, check it against the published checksums and run its replay. [Browse and filter them all](https://christopher-sl-labs.github.io/research/).
+44 preprints since September 2026 (Daugherty, Ward, Ryan), most with a certificate or verification bundle. Each link resolves to the latest version. Every paper is also in **[christopher-sl-labs/research](https://github.com/christopher-sl-labs/research)**, with `tools/verify.sh` to fetch its bundle from Zenodo, check it against the published checksums and run its replay. [Browse and filter them all](https://christopher-sl-labs.github.io/research/).
 
 <details><summary><b>Analytic number theory and arithmetic</b> (11)</summary>
 
@@ -247,16 +247,21 @@ His research loop, solvers, certificate pipelines, Lean proof checking and local
 
 </details>
 
-<details><summary><b>Quantum error correction and quantum information</b> (3)</summary>
+<details><summary><b>Quantum error correction and quantum information</b> (4)</summary>
 
+- [The Exact Joint Mean-Energy and Energy-Variance Quantum Speed Limit at Arbitrary Fidelity](https://doi.org/10.5281/zenodo.25546363) (2026-12)
 - [Replayable Lean-Checked Distance Certificates for the [[72,12,6]] and [[144,12,12]] Bivariate-Bicycle Codes](https://doi.org/10.5281/zenodo.24947389) (2026-12)
 - [New distance-12 bivariate-bicycle codes with 20 and 24 logical qubits: an exhaustive classification and checkable distances to 360 qubits](https://doi.org/10.5281/zenodo.23382174) (2026-10)
 - [Real quantum theory in the entanglement-swapping network: an exact strategy at 4√3 and machine-checked upper bounds](https://doi.org/10.5281/zenodo.23164507) (2026-10)
 
 </details>
 
-<details><summary><b>Mathematical physics and lattice models</b> (7)</summary>
+<details><summary><b>Mathematical physics and lattice models</b> (11)</summary>
 
+- [Energy Conditions of a Positive-Energy Warp Shell, Certified at Every Point and for Every Observer](https://doi.org/10.5281/zenodo.25456814) (2026-12)
+- [Certified Adiabatic Preparation of the SU(N) Lattice Gauge Vacuum at Strong Coupling](https://doi.org/10.5281/zenodo.25453948) (2026-12)
+- [A Partition-Function Finite-Size Criterion for Wilson Lattice Gauge Theory](https://doi.org/10.5281/zenodo.25452047) (2026-12)
+- [Strong-Coupling Spectral Gaps and Confinement for SU(N) Lattice Gauge Hamiltonians](https://doi.org/10.5281/zenodo.25387058) (2026-12)
 - [Global regularity for the Taylor-Green family up to |A|/nu = 28.5: a Lean proof](https://doi.org/10.5281/zenodo.23677397) (2026-10)
 - [Explicit Strong-Coupling Spectral Gaps for SU(2) and SU(3) Lattice Hamiltonians](https://doi.org/10.5281/zenodo.23597996) (2026-10)
 - [Twenty-Three Certified Decimals: Rigorous Ground-State Energies, Correlations and a Coupling Curve for the Half-Filled 4×4 Hubbard Model](https://doi.org/10.5281/zenodo.23381093) (2026-10)

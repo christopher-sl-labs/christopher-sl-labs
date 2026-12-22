@@ -14,9 +14,9 @@
 
 | | |
 |---|---|
-| Preprints, September–December 2026 | **39**, all on Zenodo with DOIs, and mirrored with one-command verification in [christopher-sl-labs/research](https://github.com/christopher-sl-labs/research) |
-| Preprints with Lean 4 kernel-checked components | **27** |
-| Preprints shipping a replay or verification bundle | **37** |
+| Preprints, September–December 2026 | **44**, all on Zenodo with DOIs, and mirrored with one-command verification in [christopher-sl-labs/research](https://github.com/christopher-sl-labs/research) |
+| Preprints with Lean 4 kernel-checked components | **30** |
+| Preprints shipping a replay or verification bundle | **42** |
 | Areas | number theory · combinatorics · complexity · quantum codes and information · mathematical physics · certified optimisation · cryptography · numerical computing |
 
 Every entry below states its result exactly as strongly as the paper does, together with the scope the paper itself declares.
@@ -54,6 +54,8 @@ These are preprints and have not yet been peer reviewed. The full comparison is 
 | 24–27 Nov 2026 | Ramsey bounds, Khrapchenko's formula-size bound and exponential DNNF lower bounds for Hamiltonicity, all in Lean 4 |
 | 3–5 Dec 2026 | Exact AES differential-characteristic minima: 30, 54, 150, then **169** for five rounds and **217** for seven |
 | 6 Dec 2026 | Lean-checked distance certificates for the [[72,12,6]] and [[144,12,12]] bivariate-bicycle codes |
+| 19–20 Dec 2026 | Volume-uniform strong-coupling gaps for SU(N) at fixed 't Hooft coupling; a finite-size criterion for Wilson lattice gauge theory certified for Z₂ in 3D and 4D; certified adiabatic vacuum preparation; energy conditions of a warp shell certified for every observer |
+| 22 Dec 2026 | The exact joint mean-energy / energy-variance quantum speed limit at arbitrary fidelity, sharp, with a 500,331-rectangle ball-arithmetic verification |
 
 ---
 
@@ -63,6 +65,7 @@ These are preprints and have not yet been peer reviewed. The full comparison is 
 
 | Result | Verification | Scope as stated |
 |---|---|---|
+| [**The exact joint mean-energy / energy-variance quantum speed limit**](https://doi.org/10.5281/zenodo.25546363) at any fidelity: a closed-form middle branch between the Mandelstam–Tamm and Margolus–Levitin bounds, sharp (attained by effective two-level states for 1 ≤ r ≤ r*, an unattained infimum beyond) | Elementary proof by a quadratic dual certificate; the key inequality also verified in Arb ball arithmetic on 500,331 parameter rectangles (δ ≤ 0.90) with an exact tiling check; replay regenerates every number | Time-independent Hamiltonians, finite second energy moment; the ball-arithmetic check covers a stated sub-domain, the theorem rests on the proof |
 | [**New distance-12 bivariate-bicycle codes**](https://doi.org/10.5281/zenodo.23382174): two inequivalent [[336,20,12]] codes and a [[360,24,12]] code, with 25% and 50% more logical qubits than the best previously reported weight-6 code at distance 12. Exhaustive enumeration shows they are the only such classes for n ≤ 360, k ≥ 20. The release also certifies the distances of the IBM bivariate-bicycle ladder, including exactly 24 for [[360,12]]. | DRAT-certified SAT, replayable search trees with a Lean-proved pruning lemma; clean replay 44/44 | Weight-6, three-term family only |
 | [**Lean-checked distances of [[72,12,6]] and the gross code [[144,12,12]]**](https://doi.org/10.5281/zenodo.24947389), by a uniform certificate route | Lean 4 with a proved-sound SAT encoder, LRAT leaves and symmetry transport; axiom sets compared exactly | Not the first Lean proof of the gross-code distance (QECLean was earlier); leaves use native evaluation |
 | [**Real quantum theory in the entanglement-swapping network**](https://doi.org/10.5281/zenodo.23164507): an exact real strategy reaching 4√3, and an upper bound of 7.6568542496, improving the published 7.6605 | Exact integer SDP certificate accepted by a checker proved sound in Lean 4 | The optimum remains open inside the interval |
@@ -113,6 +116,10 @@ These are preprints and have not yet been peer reviewed. The full comparison is 
 
 | Result | Verification | Scope as stated |
 |---|---|---|
+| [**Volume-uniform strong-coupling gaps for SU(N), every N ≥ 3**](https://doi.org/10.5281/zenodo.25387058), including a window uniform at fixed 't Hooft coupling, with Poincaré and log-Sobolev inequalities, adjoint screening and spatial Wilson-loop bounds | Bakry–Émery curvature bounds, lattice sums in exact rational arithmetic; algebraic steps and constants checked in Lean 4; tamper suite | Strong coupling in explicit windows; finite lattices of sufficient side |
+| [**A partition-function finite-size criterion for Wilson lattice gauge theory**](https://doi.org/10.5281/zenodo.25452047): a doubling test on periodic boxes implying volume-uniform transfer-matrix gaps in any dimension, certified for Z₂ in 3D to β ≈ 0.65 and 4D to β ≈ 0.14 | Rigorously rounded certificates (Rust); the scalar inequalities, recursion and iteration in Lean 4 with an axiom audit | No priority claimed for the mechanism (recent work has it); the finite-size inequality verified for SU(N) only at explicit strong coupling |
+| [**Certified adiabatic preparation of the SU(N) lattice gauge vacuum**](https://doi.org/10.5281/zenodo.25453948): exponential localisation in representation space, a gapped finite truncation and an adiabatic time quadratic in the number of plaquettes, all constants explicit | Constants and the paper's table computed in exact arithmetic (rounding unfavourably) and regenerated on replay | Conditional on the proved strong-coupling gap; constants not optimised |
+| [**Energy conditions of a positive-energy warp shell**](https://doi.org/10.5281/zenodo.25456814), certified at every point and for every observer at v = 0.02 and 0.030 (and every v ≤ 0.03024), with certified violations at v = 0.030375 and redesigned shells certified at v = 0.045 and 0.050 | Validated interval enclosures and an exact-rational all-observer audit; selected certificates replayed in the Lean 4 kernel | Version 0.9.0; a continuum model of the published shell, two pressure models; only the energy conditions are certified |
 | [**Twenty-three certified decimals for the half-filled 4×4 Hubbard model**](https://doi.org/10.5281/zenodo.23381093): ground-state energy enclosures narrower than 10⁻²⁴; at U = 4 the value rounds to −13.62185 and excludes the published −13.62192 | Rigorous Temple enclosures, Lean proofs of key steps, independent Rust checker | Finite 4×4 periodic lattice |
 | [**Navier–Stokes global regularity for the Taylor–Green family**](https://doi.org/10.5281/zenodo.23677397) up to \|A\|/ν = 28.5, against about 17.59 converted from earlier published work | Lean 4 kernel, with a second independent kernel accepting the export | Taylor–Green family and neighbourhoods only; not general regularity |
 | [**Explicit strong-coupling spectral gaps for SU(2) and SU(3)**](https://doi.org/10.5281/zenodo.23597996), uniform in the volume, at couplings 3072/95 and 1296/35 times earlier constants | Exact rational arithmetic in two implementations plus an independent verifier | Lattice at strong coupling; not the continuum mass-gap problem |
