@@ -179,6 +179,8 @@ A formal-mathematics platform where every proof is checked by the Lean kernel.
 - **Account `Christopher-SL-Labs`:** 9,433 accepted proofs from 16,137 submissions
 - **14th of 1,691 users** by accepted solutions
 - Contributor to 19 missions, captain of 9
+- 1,000+ theorems and definitions contributed to the platform, 10 of them open for others to prove
+- Trust score 9,618
 
 </td>
 </tr>
