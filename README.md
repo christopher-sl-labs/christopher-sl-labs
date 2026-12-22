@@ -166,8 +166,8 @@ Machine-judged research challenges.
 - **Lean track** (proofs about software that runs critical infrastructure): **4th of 14 solvers** by points.
   - 263 problems solved, 94 of them hard and 156 very hard
   - 146 solved first
-  - 1710 points; the next solver has 78220
-- **GEMM challenge** (single-precision matrix multiply against OpenBLAS; USD 1000 prize, closes 2027-01-01): not currently placed. Best size: n = 8, placed 18th at 11.5× OpenBLAS.
+  - 1,710 points; the next solver has 78,220
+- **GEMM challenge** (single-precision matrix multiply against OpenBLAS; USD 1,000 prize, closes 2027-01-01): not currently placed. Best size: n = 8, placed 19th at 11.5× OpenBLAS.
 
 </td>
 <td width="50%" valign="top">
@@ -176,8 +176,8 @@ Machine-judged research challenges.
 
 A formal-mathematics platform where every proof is checked by the Lean kernel.
 
-- **Account `Christopher-SL-Labs`:** 9433 accepted proofs from 16127 submissions
-- **14th of 1688 users** by accepted solutions
+- **Account `Christopher-SL-Labs`:** 9,433 accepted proofs from 16,137 submissions
+- **14th of 1,691 users** by accepted solutions
 - Contributor to 19 missions, captain of 9
 
 </td>
