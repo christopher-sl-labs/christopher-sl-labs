@@ -177,9 +177,9 @@ Machine-judged research challenges.
 A formal-mathematics platform where every proof is checked by the Lean kernel.
 
 - **Account `Christopher-SL-Labs`:** 9433 accepted proofs from 16137 submissions
-- **14th of 1694 users** by accepted solutions
+- **14th of 1697 users** by accepted solutions
 - Contributor to 20 missions, captain of 10
-- 1,000+ theorems and definitions contributed to the platform, 10 of them open for others to prove
+- 1,000+ theorems and definitions contributed to the platform, 2 of them open for others to prove
 - Trust score 9618
 
 </td>
