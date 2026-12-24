@@ -17,7 +17,7 @@
 <table>
 <tr>
 <td align="center" width="25%"><h2>44</h2>preprints<br/><sub>September–December 2026</sub></td>
-<td align="center" width="25%"><h2>30</h2>with Lean 4<br/>kernel-checked components</td>
+<td align="center" width="25%"><h2>31</h2>with Lean 4<br/>kernel-checked components</td>
 <td align="center" width="25%"><h2>42</h2>replay with<br/>one command</td>
 <td align="center" width="25%"><h2>1</h2>MacBook Pro<br/><sub>no cluster, no datacenter</sub></td>
 </tr>

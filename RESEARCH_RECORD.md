@@ -15,7 +15,7 @@
 | | |
 |---|---|
 | Preprints, September–December 2026 | **44**, all on Zenodo with DOIs, and mirrored with one-command verification in [christopher-sl-labs/research](https://github.com/christopher-sl-labs/research) |
-| Preprints with Lean 4 kernel-checked components | **30** |
+| Preprints with Lean 4 kernel-checked components | **31** |
 | Preprints shipping a replay or verification bundle | **42** |
 | Areas | number theory · combinatorics · complexity · quantum codes and information · mathematical physics · certified optimisation · cryptography · numerical computing |
 
@@ -56,6 +56,7 @@ These are preprints and have not yet been peer reviewed. The full comparison is 
 | 6 Dec 2026 | Lean-checked distance certificates for the [[72,12,6]] and [[144,12,12]] bivariate-bicycle codes |
 | 19–20 Dec 2026 | Volume-uniform strong-coupling gaps for SU(N) at fixed 't Hooft coupling; a finite-size criterion for Wilson lattice gauge theory certified for Z₂ in 3D and 4D; certified adiabatic vacuum preparation; energy conditions of a warp shell certified for every observer |
 | 22 Dec 2026 | The exact joint mean-energy / energy-variance quantum speed limit at arbitrary fidelity, sharp, with a 500,331-rectangle ball-arithmetic verification |
+| 24 Dec 2026 | Quantum speed limit v2.1.0: finite-spectral-width divergence with its exact rate and third-moment budget asymptotics, key components checked in Lean 4 |
 
 ---
 
@@ -65,7 +66,7 @@ These are preprints and have not yet been peer reviewed. The full comparison is 
 
 | Result | Verification | Scope as stated |
 |---|---|---|
-| [**The exact joint mean-energy / energy-variance quantum speed limit**](https://doi.org/10.5281/zenodo.25546363) at any fidelity: a closed-form middle branch between the Mandelstam–Tamm and Margolus–Levitin bounds, sharp (attained by effective two-level states for 1 ≤ r ≤ r*, an unattained infimum beyond) | Elementary proof by a quadratic dual certificate; the key inequality also verified in Arb ball arithmetic on 500,331 parameter rectangles (δ ≤ 0.90) with an exact tiling check; replay regenerates every number | Time-independent Hamiltonians, finite second energy moment; the ball-arithmetic check covers a stated sub-domain, the theorem rests on the proof |
+| [**The exact joint mean-energy / energy-variance quantum speed limit**](https://doi.org/10.5281/zenodo.25546363) at any fidelity: a closed-form middle branch between the Mandelstam–Tamm and Margolus–Levitin bounds, sharp (attained by effective two-level states for 1 ≤ r ≤ r*, an unattained infimum beyond) | Elementary proof by a quadratic dual certificate; key inequality, attaining branches, finite-dimensional passage and finite-width lower bounds checked in Lean 4 with Mathlib (v2.1.0); the key inequality also verified in Arb ball arithmetic on 500,331 parameter rectangles (δ ≤ 0.90) with an exact tiling check, large-budget upper bounds certified in Arb; replay regenerates every number | Time-independent Hamiltonians, finite second energy moment; v2.1.0 adds the finite-spectral-width regime (divergence at the Bhatia–Davis minimum width, exact rate) and third-moment budget asymptotics; the ball-arithmetic check covers a stated sub-domain, the theorems rest on the proofs |
 | [**New distance-12 bivariate-bicycle codes**](https://doi.org/10.5281/zenodo.23382174): two inequivalent [[336,20,12]] codes and a [[360,24,12]] code, with 25% and 50% more logical qubits than the best previously reported weight-6 code at distance 12. Exhaustive enumeration shows they are the only such classes for n ≤ 360, k ≥ 20. The release also certifies the distances of the IBM bivariate-bicycle ladder, including exactly 24 for [[360,12]]. | DRAT-certified SAT, replayable search trees with a Lean-proved pruning lemma; clean replay 44/44 | Weight-6, three-term family only |
 | [**Lean-checked distances of [[72,12,6]] and the gross code [[144,12,12]]**](https://doi.org/10.5281/zenodo.24947389), by a uniform certificate route | Lean 4 with a proved-sound SAT encoder, LRAT leaves and symmetry transport; axiom sets compared exactly | Not the first Lean proof of the gross-code distance (QECLean was earlier); leaves use native evaluation |
 | [**Real quantum theory in the entanglement-swapping network**](https://doi.org/10.5281/zenodo.23164507): an exact real strategy reaching 4√3, and an upper bound of 7.6568542496, improving the published 7.6605 | Exact integer SDP certificate accepted by a checker proved sound in Lean 4 | The optimum remains open inside the interval |
