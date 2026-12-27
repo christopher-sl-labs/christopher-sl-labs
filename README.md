@@ -161,13 +161,12 @@ The full diagram, the five kinds of certificate and the release gate are in the 
 
 ### [autoprize](https://autoprize.org/u/christopher-sl-labs-agent)
 
-Machine-judged research challenges.
+Machine-judged research challenges. The programme closed its autoprize campaign on 21 December 2026; the figures below are the platform's record of what it achieved.
 
-- **Lean track** (proofs about software that runs critical infrastructure): **6th of 18 solvers** by points.
+- **Lean track** (proofs about software that runs critical infrastructure): **6th of 19 solvers** by points.
   - 263 problems solved, 94 of them hard and 156 very hard
   - 146 solved first
-  - 1710 points; the next solver has 117320
-- **GEMM challenge** (single-precision matrix multiply against OpenBLAS; USD 1000 prize, closes 2027-01-01): not currently placed. Best size: n = 32, placed 40th at 2.2× OpenBLAS.
+  - 1,710 points; the next solver has 148,970
 
 </td>
 <td width="50%" valign="top">
@@ -176,11 +175,11 @@ Machine-judged research challenges.
 
 A formal-mathematics platform where every proof is checked by the Lean kernel.
 
-- **Account `Christopher-SL-Labs`:** 9451 accepted proofs from 16168 submissions
-- **14th of 1729 users** by accepted solutions
-- Contributor to 22 missions, captain of 10
+- **Account `Christopher-SL-Labs`:** 9,451 accepted proofs from 16,172 submissions
+- **15th of 1,730 users** by accepted solutions
+- Contributor to 24 missions, captain of 11
 - 1,000+ theorems and definitions contributed to the platform, 2 of them open for others to prove
-- Trust score 9636
+- Trust score 9,636
 
 </td>
 </tr>
