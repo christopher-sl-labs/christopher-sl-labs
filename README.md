@@ -58,7 +58,7 @@ Everything he runs fits on one 14-inch MacBook Pro with 18 GB of memory. He spen
 
 ## Highlights
 
-Six results from the programme, in plain English. Each states exactly what its paper proves.
+Eight results from the programme, in plain English. Each states exactly what its paper proves.
 
 <table>
 <tr>
@@ -111,7 +111,25 @@ The ground-state energy of the half-filled 4×4 Hubbard model is enclosed to bet
 <img src="assets/hl_numbers.jpg" width="88" align="right" alt="An oscillating function and its zeros">
 
 #### Number theory in the Lean kernel
-Explicit Littlewood bounds for real Dirichlet L-functions, proved unconditionally in Lean 4, and Dusart's bound for the sum of reciprocal primes kernel-checked for x ≥ 10372. **[Littlewood](https://doi.org/10.5281/zenodo.23424382)** · **[Dusart](https://doi.org/10.5281/zenodo.23426420)**
+Explicit Littlewood bounds for real Dirichlet L-functions, proved unconditionally in Lean 4; Dusart's bound for the sum of reciprocal primes kernel-checked for x ≥ 10372; and machine-checked statements at p = 23, including bounds on the order of the Monster group. **[Littlewood](https://doi.org/10.5281/zenodo.23424382)** · **[Dusart](https://doi.org/10.5281/zenodo.23426420)** · **[p = 23](https://doi.org/10.5281/zenodo.24452086)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="assets/hl_hubbard.jpg" width="88" align="right" alt="Energy levels of a quantum system">
+
+#### The exact quantum speed limit, jointly
+When both the mean energy and the energy spread of a state are prescribed, the exact minimum time to reach any target fidelity is a closed-form curve between the Mandelstam–Tamm and Margolus–Levitin bounds, proved sharp, with its attaining states identified. The key inequality and the attaining measures are checked in Lean 4 and in ball arithmetic. **[Paper](https://doi.org/10.5281/zenodo.25546363)**
+
+</td>
+<td width="50%" valign="top">
+
+<img src="assets/hl_fluid.jpg" width="88" align="right" alt="A sampled energy density along a worldline">
+
+#### Negative energy, bounded sharply
+The optimal constant in the Lorentzian-sampled quantum energy inequality for the massless scalar field in four dimensions, certified in ball arithmetic to 3.78447371559×10⁻⁴, about 0.283 of the Fewster–Eveson constant, and extended to every Hadamard state. Companion papers bound the Gaussian and compactly supported samplings and the massive field at 52 masses. **[Massless](https://doi.org/10.5281/zenodo.25671295)** · **[Samplings](https://doi.org/10.5281/zenodo.25686430)** · **[Massive](https://doi.org/10.5281/zenodo.25693230)**
 
 </td>
 </tr>
