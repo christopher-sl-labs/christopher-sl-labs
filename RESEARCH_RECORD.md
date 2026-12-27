@@ -180,7 +180,7 @@ flowchart TB
     G --> B[Replay bundle<br/>pinned toolchain, SHA-256 manifest,<br/>one script ending REPLAY OK]
     B --> P[(Hash-chained<br/>provenance ledger)]
     B --> Z[Zenodo DOI]
-    B --> X[External kernel judges<br/>prove2.me · autoprize]
+    B --> X[External kernel judges<br/>prove2.me · autoprize, to December 2026]
 ```
 
 ### The layers
@@ -208,7 +208,7 @@ flowchart TB
 7. **Outside acceptance.** Results also stand in places the programme does not control:
    - a DOI on Zenodo;
    - kernel acceptance on prove2.me, where every proof is re-checked by the platform's Lean kernel;
-   - the machine judge on autoprize.
+   - the machine judge on autoprize, where the programme's campaign ran until 21 December 2026 and its record stands.
 
 ### Practices that keep the claims honest
 
