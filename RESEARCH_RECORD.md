@@ -4,7 +4,7 @@
 
 **What the programme has established since September 2026, and how anyone can check it.**
 
-*As of 9 December 2026 · 39 preprints · Daugherty, Ward, Ryan · Origin Neural AI*
+*As of 27 December 2026 · 47 preprints · Daugherty, Ward, Ryan · Origin Neural AI*
 
 </div>
 
@@ -14,9 +14,9 @@
 
 | | |
 |---|---|
-| Preprints, September–December 2026 | **44**, all on Zenodo with DOIs, and mirrored with one-command verification in [christopher-sl-labs/research](https://github.com/christopher-sl-labs/research) |
+| Preprints, September–December 2026 | **47**, all on Zenodo with DOIs, and mirrored with one-command verification in [christopher-sl-labs/research](https://github.com/christopher-sl-labs/research) |
 | Preprints with Lean 4 kernel-checked components | **31** |
-| Preprints shipping a replay or verification bundle | **42** |
+| Preprints shipping a replay or verification bundle | **45** |
 | Areas | number theory · combinatorics · complexity · quantum codes and information · mathematical physics · certified optimisation · cryptography · numerical computing |
 
 Every entry below states its result exactly as strongly as the paper does, together with the scope the paper itself declares.
@@ -57,6 +57,7 @@ These are preprints and have not yet been peer reviewed. The full comparison is 
 | 19–20 Dec 2026 | Volume-uniform strong-coupling gaps for SU(N) at fixed 't Hooft coupling; a finite-size criterion for Wilson lattice gauge theory certified for Z₂ in 3D and 4D; certified adiabatic vacuum preparation; energy conditions of a warp shell certified for every observer |
 | 22 Dec 2026 | The exact joint mean-energy / energy-variance quantum speed limit at arbitrary fidelity, sharp, with a 500,331-rectangle ball-arithmetic verification |
 | 24 Dec 2026 | Quantum speed limit v2.1.0: finite-spectral-width divergence with its exact rate and third-moment budget asymptotics, key components checked in Lean 4 |
+| 26–27 Dec 2026 | The optimal constant of the Lorentzian-sampled quantum energy inequality for the massless scalar field in four dimensions, certified in ball arithmetic (about 0.283 of the Fewster–Eveson constant) and extended to every Hadamard state; certified brackets for Gaussian and compactly supported sampling; the sharp constant for the massive field, strictly decreasing in the mass, enclosed at 52 masses |
 
 ---
 
@@ -117,6 +118,9 @@ These are preprints and have not yet been peer reviewed. The full comparison is 
 
 | Result | Verification | Scope as stated |
 |---|---|---|
+| [**The sharp Lorentzian-sampled quantum energy inequality, massive scalar field**](https://doi.org/10.5281/zenodo.25693230): the sharp constant C*(μ) as the bottom of the spectrum of an explicit quadratic Hamiltonian, proved for every Hadamard state, sharp, and strictly decreasing in μ = mτ; enclosed at 52 masses in (0, 5] with relative width at most 1.3×10⁻⁵ and, by monotonicity, bounded on all of [0, 5] | Exact spectral characterisation (logarithmic-determinant integral); ball-arithmetic enclosures; monotonicity proof | Free massive scalar field in 4D Minkowski, Lorentzian sampling on a static worldline; the warp-wall consequence is conditional on the Pfenning–Ford estimate |
+| [**Certified brackets for the sharp four-dimensional quantum energy inequality**](https://doi.org/10.5281/zenodo.25686430) with Gaussian and compactly supported sampling: 2.1728204353×10⁻³ ≤ C_G ≤ 2.1728204383×10⁻³ and 3.61081055 ≤ C_cos³² ≤ 3.61085128 | Lower bounds from explicit squeezed states, upper bounds from the Fewster–Eveson identity projected on Laguerre functions; every error enclosed in ball arithmetic | Free massless scalar field, static worldline, the two named samplings |
+| [**The sharp Lorentzian-sampled quantum energy inequality, massless scalar field**](https://doi.org/10.5281/zenodo.25671295): the optimal constant, 3.784473715582×10⁻⁴ ≤ C* ≤ 3.784473715596×10⁻⁴ (0.2833 of the Fewster–Eveson constant, about one twenty-fifth of the Ford–Roman constant), holding for every Hadamard state and exact as an infimum | Exact kernel factorisation; finite uncertainty bounds converging to the Fock-space infimum; ball arithmetic; an independent ODE evaluation agreeing to about 2×10⁻¹⁰ | Free massless scalar field in 4D Minkowski, Lorentzian sampling on a static worldline; the Alcubierre-wall consequence is conditional |
 | [**Volume-uniform strong-coupling gaps for SU(N), every N ≥ 3**](https://doi.org/10.5281/zenodo.25387058), including a window uniform at fixed 't Hooft coupling, with Poincaré and log-Sobolev inequalities, adjoint screening and spatial Wilson-loop bounds | Bakry–Émery curvature bounds, lattice sums in exact rational arithmetic; algebraic steps and constants checked in Lean 4; tamper suite | Strong coupling in explicit windows; finite lattices of sufficient side |
 | [**A partition-function finite-size criterion for Wilson lattice gauge theory**](https://doi.org/10.5281/zenodo.25452047): a doubling test on periodic boxes implying volume-uniform transfer-matrix gaps in any dimension, certified for Z₂ in 3D to β ≈ 0.65 and 4D to β ≈ 0.14 | Rigorously rounded certificates (Rust); the scalar inequalities, recursion and iteration in Lean 4 with an axiom audit | No priority claimed for the mechanism (recent work has it); the finite-size inequality verified for SU(N) only at explicit strong coupling |
 | [**Certified adiabatic preparation of the SU(N) lattice gauge vacuum**](https://doi.org/10.5281/zenodo.25453948): exponential localisation in representation space, a gapped finite truncation and an adiabatic time quadratic in the number of plaquettes, all constants explicit | Constants and the paper's table computed in exact arithmetic (rounding unfavourably) and regenerated on replay | Conditional on the proved strong-coupling gap; constants not optimised |

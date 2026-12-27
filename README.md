@@ -16,9 +16,9 @@
 
 <table>
 <tr>
-<td align="center" width="25%"><h2>44</h2>preprints<br/><sub>September–December 2026</sub></td>
+<td align="center" width="25%"><h2>47</h2>preprints<br/><sub>September–December 2026</sub></td>
 <td align="center" width="25%"><h2>31</h2>with Lean 4<br/>kernel-checked components</td>
-<td align="center" width="25%"><h2>42</h2>replay with<br/>one command</td>
+<td align="center" width="25%"><h2>45</h2>replay with<br/>one command</td>
 <td align="center" width="25%"><h2>1</h2>MacBook Pro<br/><sub>no cluster, no datacenter</sub></td>
 </tr>
 </table>
@@ -38,7 +38,7 @@ What sets him apart is that **his results are built to be checked, not believed.
 <td width="33%" valign="top">
 
 ### Verified by construction
-Nothing produced by a solver, a search or a language model is trusted. A result counts only when its certificate passes an independent check. 42 of the 44 papers ship a script that replays those checks and regenerates their numbers.
+Nothing produced by a solver, a search or a language model is trusted. A result counts only when its certificate passes an independent check. 45 of the 47 papers ship a script that replays those checks and regenerates their numbers.
 
 </td>
 <td width="33%" valign="top">
@@ -117,7 +117,7 @@ Explicit Littlewood bounds for real Dirichlet L-functions, proved unconditionall
 </tr>
 </table>
 
-<div align="center"><b><a href="RESEARCH_RECORD.md">All 44 results, with how each is verified and its stated scope →</a></b><br/><a href="https://github.com/christopher-sl-labs/research#how-these-papers-differ-from-a-typical-lean-paper">How these papers differ from a typical Lean paper →</a></div>
+<div align="center"><b><a href="RESEARCH_RECORD.md">All 47 results, with how each is verified and its stated scope →</a></b><br/><a href="https://github.com/christopher-sl-labs/research#how-these-papers-differ-from-a-typical-lean-paper">How these papers differ from a typical Lean paper →</a></div>
 
 ## How he earns trust
 
