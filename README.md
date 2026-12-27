@@ -137,6 +137,18 @@ The optimal constant in the Lorentzian-sampled quantum energy inequality for the
 
 <div align="center"><b><a href="RESEARCH_RECORD.md">All 47 results, with how each is verified and its stated scope →</a></b><br/><a href="https://github.com/christopher-sl-labs/research#how-these-papers-differ-from-a-typical-lean-paper">How these papers differ from a typical Lean paper →</a></div>
 
+## Benchmarks
+
+Where he stands out, measured on the one laptop and published with the data behind every figure in **[research/BENCHMARKS.md](https://github.com/christopher-sl-labs/research/blob/main/BENCHMARKS.md)**:
+
+- **Formal proofs accepted by an external kernel**: 9,451 accepted proofs on prove2.me, 14th of 1,724 users by accepted solutions (26 December 2026).
+- **Max-Cut at scale within laptop memory**: 67,108,864 vertices annealed in 28.5 s with a 2,583 MiB peak, 40 bytes per vertex.
+- **Public instances in 60 seconds**: G22 one edge short of the published best-known cut, cold start.
+- **A sealed public formal benchmark**: 25 of 64 frozen miniF2F test tasks with an 8-billion-parameter local prover, a yardstick the system did not choose and not state of the art.
+- **Test discipline**: 3,291 tests passed, 0 failed, at the benchmark build.
+
+The same page reports the preregistered hypotheses that were **not met** (the cooperative ensemble did not beat the plain annealer at scale) with every witness recounted.
+
 ## How he earns trust
 
 Language models *propose*: a local prover model, and a cloud model only for the drafts of his own code fixes (the runtime is otherwise local-only). Only exact code and the Lean kernel *establish* what is true.
