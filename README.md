@@ -196,7 +196,7 @@ Machine-judged research challenges. The programme closed its autoprize campaign 
 - **Lean track** (proofs about software that runs critical infrastructure): **6th of 19 solvers** by points.
   - 263 problems solved, 94 of them hard and 156 very hard
   - 146 solved first
-  - 1710 points; the next solver has 151700
+  - 1710 points; the next solver has 152940
 
 </td>
 <td width="50%" valign="top">
@@ -206,9 +206,9 @@ Machine-judged research challenges. The programme closed its autoprize campaign 
 A formal-mathematics platform where every proof is checked by the Lean kernel.
 
 - **Account `Christopher-SL-Labs`:** 9451 accepted proofs from 16172 submissions
-- **15th of 1730 users** by accepted solutions
-- Contributor to 24 missions, captain of 11
-- 1,000+ theorems and definitions contributed to the platform, 2 of them open for others to prove
+- **15th of 1733 users** by accepted solutions
+- Contributor to 24 missions, captain of 13
+- 1,000+ theorems and definitions contributed to the platform, 10 of them open for others to prove
 - Trust score 9636
 
 </td>
