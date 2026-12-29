@@ -4,7 +4,7 @@
 
 **What the programme has established since September 2026, and how anyone can check it.**
 
-*As of 27 December 2026 · 47 preprints · Daugherty, Ward, Ryan · Origin Neural AI*
+*As of 29 December 2026 · 49 preprints · Daugherty, Ward, Ryan · Origin Neural AI*
 
 </div>
 
@@ -14,9 +14,9 @@
 
 | | |
 |---|---|
-| Preprints, September–December 2026 | **47**, all on Zenodo with DOIs, and mirrored with one-command verification in [christopher-sl-labs/research](https://github.com/christopher-sl-labs/research) |
+| Preprints, September–December 2026 | **49**, all on Zenodo with DOIs, and mirrored with one-command verification in [christopher-sl-labs/research](https://github.com/christopher-sl-labs/research) |
 | Preprints with Lean 4 kernel-checked components | **31** |
-| Preprints shipping a replay or verification bundle | **45** |
+| Preprints shipping a replay or verification bundle | **47** |
 | Areas | number theory · combinatorics · complexity · quantum codes and information · mathematical physics · certified optimisation · cryptography · numerical computing |
 
 Every entry below states its result exactly as strongly as the paper does, together with the scope the paper itself declares.
@@ -58,6 +58,7 @@ These are preprints and have not yet been peer reviewed. The full comparison is 
 | 22 Dec 2026 | The exact joint mean-energy / energy-variance quantum speed limit at arbitrary fidelity, sharp, with a 500,331-rectangle ball-arithmetic verification |
 | 24 Dec 2026 | Quantum speed limit v2.1.0: finite-spectral-width divergence with its exact rate and third-moment budget asymptotics, key components checked in Lean 4 |
 | 26–27 Dec 2026 | The optimal constant of the Lorentzian-sampled quantum energy inequality for the massless scalar field in four dimensions, certified in ball arithmetic (about 0.283 of the Fewster–Eveson constant) and extended to every Hadamard state; certified brackets for Gaussian and compactly supported sampling; the sharp constant for the massive field, strictly decreasing in the mass, enclosed at 52 masses |
+| 28–29 Dec 2026 | Quantum-energy-inequality brackets v1.1.0 (convergence of the frame and trial hierarchies proved, cos³² bracket narrowed to relative width 4.1×10⁻⁷); the exact supremum of the decimation Hessian for one SU(2) cube; the exact limit 3/5 of recursive bimagic balance in an affine digit family |
 
 ---
 
@@ -102,6 +103,7 @@ These are preprints and have not yet been peer reviewed. The full comparison is 
 
 | Result | Verification | Scope as stated |
 |---|---|---|
+| [**Carries and the limits of recursive bimagic balance**](https://doi.org/10.5281/zenodo.25749422): for squares of order 8ᵏ read from the binary digits of an affine map over Z/2ᵏ, the largest possible share of bimagic aligned 8×8 blocks determined exactly for every k (decreasing to 3/5); the family counted exactly at orders 8, 64 and 512 | Finite Fourier expansion and Hölder's inequality, attained by one fixed integer rule; two steps are finite computer checks; programs, outputs and a claims ledger with checksums | The affine digit family only; the classification of order-8 bimagic squares into 136,244 classes is Gaspalou's |
 | [**No degree-4 vertex in a hypothetical (3,10)-graph of order 40**](https://doi.org/10.5281/zenodo.22945441), removing a diameter-2 hypothesis from earlier work | DRAT proof checked by drat-trim | One of six cases; "not progress toward a Ramsey value" |
 | [**Kernel-evaluated Ramsey bounds in Lean 4**](https://doi.org/10.5281/zenodo.24505784): twelve classical lower bounds with witnesses on up to 101 vertices, and R(3,3), R(3,4), R(3,5), R(4,4) exactly | Lean kernel evaluation with a verified bitmask clique checker; no native evaluation | No new bound claimed |
 | [**Eigenvalue coincidences on the triangular-lattice torus**](https://doi.org/10.5281/zenodo.23437270): exactly sixteen sporadic coincidence classes; multiplicity at most 48, with equality iff 420 \| M | Exact integer arithmetic; existence of each coincidence Lean-checked | Computer-assisted classification |
@@ -118,8 +120,9 @@ These are preprints and have not yet been peer reviewed. The full comparison is 
 
 | Result | Verification | Scope as stated |
 |---|---|---|
+| [**Exact extremal Hessians for a finite SU(2) gauge-decimation model**](https://doi.org/10.5281/zenodo.25629707): for one isolated cube at coupling 0 < a ≤ 1/40, ‖R(B)‖ ≤ 6(c − h) − 0.14·a⁴·S(B), so the supremum 6(c − h) of the Hessian norm is attained exactly on the alternating orbit | Exact closed-surface integration and a maximising-vector perturbation lemma; all constants and polynomial identities in exact rational arithmetic; pre-registered | One isolated cube, linear weights; not interacting cubes, Wilson weights, infinite volume or the continuum; says nothing about the Yang–Mills mass gap |
 | [**The sharp Lorentzian-sampled quantum energy inequality, massive scalar field**](https://doi.org/10.5281/zenodo.25693230): the sharp constant C*(μ) as the bottom of the spectrum of an explicit quadratic Hamiltonian, proved for every Hadamard state, sharp, and strictly decreasing in μ = mτ; enclosed at 52 masses in (0, 5] with relative width at most 1.3×10⁻⁵ and, by monotonicity, bounded on all of [0, 5] | Exact spectral characterisation (logarithmic-determinant integral); ball-arithmetic enclosures; monotonicity proof | Free massive scalar field in 4D Minkowski, Lorentzian sampling on a static worldline; the warp-wall consequence is conditional on the Pfenning–Ford estimate |
-| [**Certified brackets for the sharp four-dimensional quantum energy inequality**](https://doi.org/10.5281/zenodo.25686430) with Gaussian and compactly supported sampling: 2.1728204353×10⁻³ ≤ C_G ≤ 2.1728204383×10⁻³ and 3.61081055 ≤ C_cos³² ≤ 3.61085128 | Lower bounds from explicit squeezed states, upper bounds from the Fewster–Eveson identity projected on Laguerre functions; every error enclosed in ball arithmetic | Free massless scalar field, static worldline, the two named samplings |
+| [**Certified brackets for the sharp four-dimensional quantum energy inequality**](https://doi.org/10.5281/zenodo.25686430) with Gaussian and compactly supported sampling: 2.1728204353×10⁻³ ≤ C_G ≤ 2.1728204383×10⁻³ and 3.61081087 ≤ C_cos³² ≤ 3.61081236 (v1.1.0, which also proves that the frame and Laguerre trial hierarchies converge to the sharp constant; no rate is proved) | Lower bounds from explicit squeezed states, upper bounds from the Fewster–Eveson identity projected on Laguerre functions; every error enclosed in ball arithmetic | Free massless scalar field, static worldline, the two named samplings |
 | [**The sharp Lorentzian-sampled quantum energy inequality, massless scalar field**](https://doi.org/10.5281/zenodo.25671295): the optimal constant, 3.784473715582×10⁻⁴ ≤ C* ≤ 3.784473715596×10⁻⁴ (0.2833 of the Fewster–Eveson constant, about one twenty-fifth of the Ford–Roman constant), holding for every Hadamard state and exact as an infimum | Exact kernel factorisation; finite uncertainty bounds converging to the Fock-space infimum; ball arithmetic; an independent ODE evaluation agreeing to about 2×10⁻¹⁰ | Free massless scalar field in 4D Minkowski, Lorentzian sampling on a static worldline; the Alcubierre-wall consequence is conditional |
 | [**Volume-uniform strong-coupling gaps for SU(N), every N ≥ 3**](https://doi.org/10.5281/zenodo.25387058), including a window uniform at fixed 't Hooft coupling, with Poincaré and log-Sobolev inequalities, adjoint screening and spatial Wilson-loop bounds | Bakry–Émery curvature bounds, lattice sums in exact rational arithmetic; algebraic steps and constants checked in Lean 4; tamper suite | Strong coupling in explicit windows; finite lattices of sufficient side |
 | [**A partition-function finite-size criterion for Wilson lattice gauge theory**](https://doi.org/10.5281/zenodo.25452047): a doubling test on periodic boxes implying volume-uniform transfer-matrix gaps in any dimension, certified for Z₂ in 3D to β ≈ 0.65 and 4D to β ≈ 0.14 | Rigorously rounded certificates (Rust); the scalar inequalities, recursion and iteration in Lean 4 with an axiom audit | No priority claimed for the mechanism (recent work has it); the finite-size inequality verified for SU(N) only at explicit strong coupling |
