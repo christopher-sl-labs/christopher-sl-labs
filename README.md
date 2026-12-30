@@ -16,9 +16,9 @@
 
 <table>
 <tr>
-<td align="center" width="25%"><h2>49</h2>preprints<br/><sub>September–December 2026</sub></td>
+<td align="center" width="25%"><h2>51</h2>preprints<br/><sub>September–December 2026</sub></td>
 <td align="center" width="25%"><h2>31</h2>with Lean 4<br/>kernel-checked components</td>
-<td align="center" width="25%"><h2>47</h2>replay with<br/>one command</td>
+<td align="center" width="25%"><h2>49</h2>replay with<br/>one command</td>
 <td align="center" width="25%"><h2>1</h2>MacBook Pro<br/><sub>no cluster, no datacenter</sub></td>
 </tr>
 </table>
@@ -38,7 +38,7 @@ What sets him apart is that **his results are built to be checked, not believed.
 <td width="33%" valign="top">
 
 ### Verified by construction
-Nothing produced by a solver, a search or a language model is trusted. A result counts only when its certificate passes an independent check. 47 of the 49 papers ship a script that replays those checks and regenerates their numbers.
+Nothing produced by a solver, a search or a language model is trusted. A result counts only when its certificate passes an independent check. 49 of the 51 papers ship a script that replays those checks and regenerates their numbers.
 
 </td>
 <td width="33%" valign="top">
@@ -135,7 +135,7 @@ The optimal constant in the Lorentzian-sampled quantum energy inequality for the
 </tr>
 </table>
 
-<div align="center"><b><a href="RESEARCH_RECORD.md">All 49 results, with how each is verified and its stated scope →</a></b><br/><a href="https://github.com/christopher-sl-labs/research#how-these-papers-differ-from-a-typical-lean-paper">How these papers differ from a typical Lean paper →</a></div>
+<div align="center"><b><a href="RESEARCH_RECORD.md">All 51 results, with how each is verified and its stated scope →</a></b><br/><a href="https://github.com/christopher-sl-labs/research#how-these-papers-differ-from-a-typical-lean-paper">How these papers differ from a typical Lean paper →</a></div>
 
 ## Benchmarks
 
@@ -243,7 +243,7 @@ His research loop, solvers, certificate pipelines, Lean proof checking and local
 
 ## Publications
 
-49 preprints since September 2026 (Daugherty, Ward, Ryan), most with a certificate or verification bundle. Each link resolves to the latest version. Every paper is also in **[christopher-sl-labs/research](https://github.com/christopher-sl-labs/research)**, with `tools/verify.sh` to fetch its bundle from Zenodo, check it against the published checksums and run its replay. [Browse and filter them all](https://christopher-sl-labs.github.io/research/).
+51 preprints since September 2026 (Daugherty, Ward, Ryan), most with a certificate or verification bundle. Each link resolves to the latest version. Every paper is also in **[christopher-sl-labs/research](https://github.com/christopher-sl-labs/research)**, with `tools/verify.sh` to fetch its bundle from Zenodo, check it against the published checksums and run its replay. [Browse and filter them all](https://christopher-sl-labs.github.io/research/).
 
 <details><summary><b>Analytic number theory and arithmetic</b> (11)</summary>
 
@@ -288,8 +288,10 @@ His research loop, solvers, certificate pipelines, Lean proof checking and local
 
 </details>
 
-<details><summary><b>Mathematical physics and lattice models</b> (15)</summary>
+<details><summary><b>Mathematical physics and lattice models</b> (17)</summary>
 
+- [Certified Brackets for the Sharp Gaussian-Sampled Quantum Energy Inequality for the Massive Scalar Field in Four Dimensions](https://doi.org/10.5281/zenodo.25759836) (2026-12)
+- [Transfer-Matrix Gaps at Every Coupling of an Interval for Lattice Gauge Theories with Finite Gauge Group](https://doi.org/10.5281/zenodo.25757987) (2026-12)
 - [Exact Extremal Hessians and Quantitative Stability for a Finite SU(2) Gauge-Decimation Model](https://doi.org/10.5281/zenodo.25629707) (2026-12)
 - [The Sharp Lorentzian-Sampled Quantum Energy Inequality for the Massive Scalar Field in Four Dimensions](https://doi.org/10.5281/zenodo.25693230) (2026-12)
 - [Certified Brackets for the Sharp Four-Dimensional Quantum Energy Inequality with Gaussian and Compactly Supported Sampling](https://doi.org/10.5281/zenodo.25686430) (2026-12)
