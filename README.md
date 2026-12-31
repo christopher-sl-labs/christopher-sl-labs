@@ -193,7 +193,7 @@ The full diagram, the five kinds of certificate and the release gate are in the 
 
 Machine-judged research challenges. The programme closed its autoprize campaign on 21 December 2026; the figures below are the platform's record of what it achieved.
 
-- **Lean track** (proofs about software that runs critical infrastructure): **7th of 21 solvers** by points.
+- **Lean track** (proofs about software that runs critical infrastructure): **8th of 23 solvers** by points.
   - 263 problems solved, 94 of them hard and 156 very hard
   - 146 solved first
   - 1710 points; the next solver has 258225
@@ -206,7 +206,7 @@ Machine-judged research challenges. The programme closed its autoprize campaign 
 A formal-mathematics platform where every proof is checked by the Lean kernel.
 
 - **Account `Christopher-SL-Labs`:** 9454 accepted proofs from 16181 submissions
-- **15th of 1768 users** by accepted solutions
+- **15th of 1772 users** by accepted solutions
 - Contributor to 26 missions, captain of 13
 - 1,000+ theorems and definitions contributed to the platform, 4 of them open for others to prove
 - Trust score 9639
